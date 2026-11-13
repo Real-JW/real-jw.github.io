@@ -9,7 +9,10 @@
   </div>
   <div class="dataContainer3">
     <a href="aboutMe.html" style="text-decoration: none;">
-      <img id="profile-image" src="{{profile-image}}" alt="{{name}} Profile Picture" width="150" height="150">
+      <picture>
+        <source type="image/webp" srcset="assets/images/profile-250.webp 250w, assets/images/profile-500.webp 500w" sizes="250px">
+        <img id="profile-image" src="assets/images/profile-250.png" srcset="assets/images/profile-250.png 250w, assets/images/profile-500.png 500w" sizes="250px" alt="{{name}} Profile Picture" width="250" height="250" fetchpriority="high">
+      </picture>
     </a>
   </div>
 </div>

@@ -1,3 +1,8 @@
+<meta name="color-scheme" content="light dark">
+<script>
+try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}
+</script>
+<meta name="text-scale" content="scale">
 <meta name="description" content="{{description}}">
 <link rel="canonical" href="{{canonical}}">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,4 +20,7 @@
 {{verification}}
 <script type="application/ld+json">
 {{structured-data}}
+</script>
+<script type="speculationrules">
+{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/assets/*"}}]}, "eagerness": "moderate"}]}
 </script>

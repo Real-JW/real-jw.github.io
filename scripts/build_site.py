@@ -126,7 +126,7 @@ I serve as a reviewer for {escape(personal['reviewer'])}.<br>'''
             heading = 'h1' if (component, page) in (('about-summary', 'aboutMe.html'), ('blog-posts', 'blog.html')) else 'h2'
             content = render((ROOT / 'includes' / f'{component}.html').read_text(), {**values, 'heading': heading})
             if component == 'nav':
-                content = content.replace(f'class="nav-link" href="{page}"', f'class="nav-link active" href="{page}" aria-current="page"')
+                content = content.replace(f'class="nav-link" href="{page}"', f'class="nav-link" href="{page}" aria-current="page"')
             components[component] = content
         source = (ROOT / '_templates' / page).read_text()
         outputs[page] = render(source, {**components, 'title': escape(info['title']), 'metadata': metadata})

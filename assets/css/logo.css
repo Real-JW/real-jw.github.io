@@ -29,10 +29,6 @@
 }
 
 .logo-block .logo-toggle:focus-visible {
-  outline: 3px solid #500000;
+  outline: 3px solid var(--focus-ring);
   outline-offset: -6px;
-}
-
-.dark-mode .logo-block .logo-toggle:focus-visible {
-  outline-color: #ffffff;
 }

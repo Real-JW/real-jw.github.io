@@ -12,7 +12,12 @@
     </style>
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/logo.css">
-    <meta name="description" content="Jiawen Wu is a Ph.D. student at Texas A&amp;M University researching zero-knowledge proofs (ZKP), hardware accelerators, hardware security, and LLM agents for EDA.">
+    <meta name="color-scheme" content="light dark">
+<script>
+try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}
+</script>
+<meta name="text-scale" content="scale">
+<meta name="description" content="Jiawen Wu is a Ph.D. student at Texas A&amp;M University researching zero-knowledge proofs (ZKP), hardware accelerators, hardware security, and LLM agents for EDA.">
 <link rel="canonical" href="https://real-jw.github.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -82,18 +87,21 @@
   ]
 }
 </script>
+<script type="speculationrules">
+{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/assets/*"}}]}, "eagerness": "moderate"}]}
+</script>
 
   </head>
   <body>
     <div id='nav-container'><div class="nav-container">
   <nav class="pill-nav" aria-label="Main navigation">
     <ul>
-      <li><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+      <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
       <li><a class="nav-link" href="aboutMe.html">About Me</a></li>
       <li><a class="nav-link" href="research.html">Research</a></li>
       <li><a class="nav-link" href="blog.html">Blog</a></li>
       <li><a class="nav-link" href="contact.html">Contact</a></li>
-      <li><button id="dark-mode-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">Dark</button></li>
+      <li><button id="theme-toggle" type="button"><span class="visually-hidden">Switch to </span><span class="theme-to-dark">Dark</span><span class="theme-to-light">Light</span><span class="visually-hidden"> theme</span></button></li>
     </ul>
   </nav>
 </div>
@@ -113,7 +121,10 @@
   </div>
   <div class="dataContainer3">
     <a href="aboutMe.html" style="text-decoration: none;">
-      <img id="profile-image" src="assets/images/ProfilePic.png" alt="Jiawen Wu Profile Picture" width="150" height="150">
+      <picture>
+        <source type="image/webp" srcset="assets/images/profile-250.webp 250w, assets/images/profile-500.webp 500w" sizes="250px">
+        <img id="profile-image" src="assets/images/profile-250.png" srcset="assets/images/profile-250.png 250w, assets/images/profile-500.png 500w" sizes="250px" alt="Jiawen Wu Profile Picture" width="250" height="250" fetchpriority="high">
+      </picture>
     </a>
   </div>
 </div>

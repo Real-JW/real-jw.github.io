@@ -31,6 +31,16 @@ publish the repository root; no hosting migration or JavaScript runtime is neede
 | `assets/css/` | Existing visual styling |
 | `assets/js/` | Dark-mode and logo interactions; content does not depend on these |
 
+The page follows the visitor's OS light/dark setting by default. The nav toggle
+switches to the opposite scheme and stores that choice; toggling back to the OS
+scheme clears it. Colors are tokens in `assets/css/style.css` that use
+`light-dark()`.
+
+The profile photo and banner are served as resized WebP files, with PNG/JPEG
+fallbacks. After replacing `assets/images/ProfilePic.png` or `Banna.jpg`, run
+`python3 scripts/optimize_images.py` (requires Pillow) and commit the generated
+`profile-*` and `banner-*` files.
+
 Set `profile.json`'s `lastUpdated` when editing the profile. News dates render in
 English without browser timezone shifts. Items with no destination URL render as
 text instead of links that reload the current page. The build escapes content and

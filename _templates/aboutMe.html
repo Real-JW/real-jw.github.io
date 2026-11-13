@@ -19,7 +19,10 @@
     <main class="main">
       <div class="mainContainer">
         <div class="dataContainer">
-          <img src="assets/images/Banna.jpg" alt="Banna">
+          <picture>
+            <source type="image/webp" srcset="assets/images/banner-720.webp 720w, assets/images/banner-1080.webp 1080w, assets/images/banner-1620.webp 1620w, assets/images/banner-2160.webp 2160w" sizes="(max-width: 1100px) calc(100vw - 20px), 1080px">
+            <img class="banner" src="assets/images/banner-1080.jpg" srcset="assets/images/banner-720.jpg 720w, assets/images/banner-1080.jpg 1080w, assets/images/banner-1620.jpg 1620w, assets/images/banner-2160.jpg 2160w" sizes="(max-width: 1100px) calc(100vw - 20px), 1080px" alt="Banna" width="1080" height="720" fetchpriority="high">
+          </picture>
 
           <div id='education-container'>{{education}}</div>
 

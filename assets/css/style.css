@@ -1,20 +1,165 @@
+/* ---------------------------------------------------------------------------
+   Color tokens
+   Every color has a light and a dark value. The page follows the OS color
+   scheme by default; the nav toggle can pin one by updating
+   <meta name="color-scheme">, which is mapped to the color-scheme property
+   below so light-dark() follows it.
+   --------------------------------------------------------------------------- */
+:root {
+  --brand: #500000;
+
+  --page-bg-light: #f5f5f7;        --page-bg-dark: #000000;
+  --main-bg-light: transparent;    --main-bg-dark: #131313;
+  --text-light: #131313;           --text-dark: #f0f0f0;
+  --card-bg-light: #ffffff;        --card-bg-dark: #000000;
+  --subcard-bg-light: #f5f5f7;     --subcard-bg-dark: #131313;
+  --text1-light: #161617;          --text1-dark: #ffffff;
+  --heading-light: #000000;        --heading-dark: #ffffff;
+  --bio-light: #1d1d1f;            --bio-dark: #d8d8d8;
+  --bio1-light: #565656;           --bio1-dark: #bdbdbd;
+  --highlight-light: #500000;      --highlight-dark: #ffffff;
+  --footer-bg-light: #ffffff;      --footer-bg-dark: #000000;
+  --button-bg-light: #dedede;      --button-bg-dark: #252525;
+  --button-text-light: #000000;    --button-text-dark: #ffffff;
+  --nav-bg-light: rgba(255, 255, 255, 0.1);  --nav-bg-dark: rgba(0, 0, 0, 0.8);
+  --nav-bg-hover-light: rgba(255, 255, 255, 0.5);  --nav-bg-hover-dark: rgba(0, 0, 0, 0.9);
+  --nav-border-light: rgba(0, 0, 0, 0.08);   --nav-border-dark: rgba(255, 255, 255, 0.1);
+  --nav-link-bg-light: transparent;          --nav-link-bg-dark: #252525;
+  --nav-link-light: #000000dd;     --nav-link-dark: #bdbdbd;
+  --nav-link-hover-light: #500000; --nav-link-hover-dark: #ffffff;
+  --nav-wash-light: rgba(0, 0, 0, 0.05);     --nav-wash-dark: rgba(255, 255, 255, 0.05);
+  --nav-active-bg-light: #500000;  --nav-active-bg-dark: #ffffff;
+  --nav-active-hover-bg-light: #500000;      --nav-active-hover-bg-dark: #f0f0f0;
+  --nav-active-text-light: #ffffff;          --nav-active-text-dark: #131313;
+  --nav-active-shadow-light: rgba(19, 19, 19, 0.25);  --nav-active-shadow-dark: rgba(255, 255, 255, 0.15);
+  --focus-ring-light: #500000;     --focus-ring-dark: #ffffff;
+
+  --page-bg: var(--page-bg-light);
+  --main-bg: var(--main-bg-light);
+  --text: var(--text-light);
+  --card-bg: var(--card-bg-light);
+  --subcard-bg: var(--subcard-bg-light);
+  --text1: var(--text1-light);
+  --heading: var(--heading-light);
+  --bio: var(--bio-light);
+  --bio1: var(--bio1-light);
+  --highlight: var(--highlight-light);
+  --footer-bg: var(--footer-bg-light);
+  --button-bg: var(--button-bg-light);
+  --button-text: var(--button-text-light);
+  --nav-bg: var(--nav-bg-light);
+  --nav-bg-hover: var(--nav-bg-hover-light);
+  --nav-border: var(--nav-border-light);
+  --nav-link-bg: var(--nav-link-bg-light);
+  --nav-link: var(--nav-link-light);
+  --nav-link-hover: var(--nav-link-hover-light);
+  --nav-wash: var(--nav-wash-light);
+  --nav-active-bg: var(--nav-active-bg-light);
+  --nav-active-hover-bg: var(--nav-active-hover-bg-light);
+  --nav-active-text: var(--nav-active-text-light);
+  --nav-active-shadow: var(--nav-active-shadow-light);
+  --focus-ring: var(--focus-ring-light);
+
+  /* The base declaration must stay "light dark" so the OS preference is the default. */
+  color-scheme: light dark;
+  accent-color: var(--brand);
+}
+
+/* Fallback for browsers without light-dark(): follow the OS preference only. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: var(--page-bg-dark);
+    --main-bg: var(--main-bg-dark);
+    --text: var(--text-dark);
+    --card-bg: var(--card-bg-dark);
+    --subcard-bg: var(--subcard-bg-dark);
+    --text1: var(--text1-dark);
+    --heading: var(--heading-dark);
+    --bio: var(--bio-dark);
+    --bio1: var(--bio1-dark);
+    --highlight: var(--highlight-dark);
+    --footer-bg: var(--footer-bg-dark);
+    --button-bg: var(--button-bg-dark);
+    --button-text: var(--button-text-dark);
+    --nav-bg: var(--nav-bg-dark);
+    --nav-bg-hover: var(--nav-bg-hover-dark);
+    --nav-border: var(--nav-border-dark);
+    --nav-link-bg: var(--nav-link-bg-dark);
+    --nav-link: var(--nav-link-dark);
+    --nav-link-hover: var(--nav-link-hover-dark);
+    --nav-wash: var(--nav-wash-dark);
+    --nav-active-bg: var(--nav-active-bg-dark);
+    --nav-active-hover-bg: var(--nav-active-hover-bg-dark);
+    --nav-active-text: var(--nav-active-text-dark);
+    --nav-active-shadow: var(--nav-active-shadow-dark);
+    --focus-ring: var(--focus-ring-dark);
+  }
+}
+
+/* Modern browsers: tokens follow the used color-scheme, including the toggle's override. */
+@supports (color: light-dark(white, black)) {
+  :root {
+    --page-bg: light-dark(var(--page-bg-light), var(--page-bg-dark));
+    --main-bg: light-dark(var(--main-bg-light), var(--main-bg-dark));
+    --text: light-dark(var(--text-light), var(--text-dark));
+    --card-bg: light-dark(var(--card-bg-light), var(--card-bg-dark));
+    --subcard-bg: light-dark(var(--subcard-bg-light), var(--subcard-bg-dark));
+    --text1: light-dark(var(--text1-light), var(--text1-dark));
+    --heading: light-dark(var(--heading-light), var(--heading-dark));
+    --bio: light-dark(var(--bio-light), var(--bio-dark));
+    --bio1: light-dark(var(--bio1-light), var(--bio1-dark));
+    --highlight: light-dark(var(--highlight-light), var(--highlight-dark));
+    --footer-bg: light-dark(var(--footer-bg-light), var(--footer-bg-dark));
+    --button-bg: light-dark(var(--button-bg-light), var(--button-bg-dark));
+    --button-text: light-dark(var(--button-text-light), var(--button-text-dark));
+    --nav-bg: light-dark(var(--nav-bg-light), var(--nav-bg-dark));
+    --nav-bg-hover: light-dark(var(--nav-bg-hover-light), var(--nav-bg-hover-dark));
+    --nav-border: light-dark(var(--nav-border-light), var(--nav-border-dark));
+    --nav-link-bg: light-dark(var(--nav-link-bg-light), var(--nav-link-bg-dark));
+    --nav-link: light-dark(var(--nav-link-light), var(--nav-link-dark));
+    --nav-link-hover: light-dark(var(--nav-link-hover-light), var(--nav-link-hover-dark));
+    --nav-wash: light-dark(var(--nav-wash-light), var(--nav-wash-dark));
+    --nav-active-bg: light-dark(var(--nav-active-bg-light), var(--nav-active-bg-dark));
+    --nav-active-hover-bg: light-dark(var(--nav-active-hover-bg-light), var(--nav-active-hover-bg-dark));
+    --nav-active-text: light-dark(var(--nav-active-text-light), var(--nav-active-text-dark));
+    --nav-active-shadow: light-dark(var(--nav-active-shadow-light), var(--nav-active-shadow-dark));
+    --focus-ring: light-dark(var(--focus-ring-light), var(--focus-ring-dark));
+  }
+}
+
+/* Map the <meta name="color-scheme"> override (set by the toggle) back onto the cascade. */
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+/* ---------------------------------------------------------------------------
+   Page
+   --------------------------------------------------------------------------- */
 body, html {
   font-family: Arial, Helvetica, sans-serif;
   width: 100%;
   height: 100%;
   padding: 0;
   margin: 0;
-  color: #131313;
-  font-size: 20px;
+  color: var(--text);
   font-weight: bold;
   line-height: 1.5;
   transition: background-color 0.2s ease, color 0.2s ease;
-  background-color: #f5f5f7;
+  background-color: var(--page-bg);
+}
+
+/* Root font size is left to the browser so OS text scaling applies. */
+body {
+  font-size: 1.25rem;
 }
 
 .main {
   width: 100%;
   padding-top: 72px; /* Adjusted for fixed header */
+  background-color: var(--main-bg);
 }
 
 .mainContainer {
@@ -23,16 +168,7 @@ body, html {
   justify-content: center;
   margin-left: 10px;
   margin-right: 10px;
-}
-
-.mainContainer3 {
-  display: flex;
-  margin-top: 3%;
-  background-color: #000000;
-  background-size: 100%;
-  color: #000000;
-  justify-content: center;
-  width: 100%;
+  background-color: var(--main-bg);
 }
 
 .dataContainer {
@@ -47,14 +183,10 @@ body, html {
 .dataContainer2 {
   display: grid;
   justify-content: normal;
-    margin-top: 3%;
-    margin-left: 3%;
-    margin-right: 3%;
-    margin-bottom: 3%;
+  margin: 3%;
   grid-template-columns: 70% 30%;
   grid-template-rows: 100%;
 }
-
 
 .dataContainer3 {
   display: flex;
@@ -76,68 +208,36 @@ img {
   z-index: 1;
 }
 
-.headerimg {
-  max-width:250px;
-  max-height:250px;
-  justify-content: center;
-  width:auto;
-  height:auto;
-  position: relative;
-  top: auto;
-  object-fit: contain;
-}
-@media screen and (max-width: 1000px) {
-  .headerimg {max-width:150px;
-    max-height:150px;}
-}
-@media screen and (max-width: 550px) {
-  .headerimg {max-width:100px;
-    max-height:100px;}
+/* The banner fills the content column; width/height attributes reserve its space. */
+img.banner {
+  width: 100%;
 }
 
-
+/* Fluid type: scales smoothly between the old breakpoint sizes. */
 .header1 {
   text-align: left;
   color: #ffffff;
-  font-size: 96px;
+  font-size: clamp(2.4rem, 0.4rem + 8.5vw, 6rem);
   font-weight: bold;
   margin: 8px;
-}
-@media screen and (max-width: 1000px) {
-.header1 {font-size: 64px;}
-}
-@media screen and (max-width: 550px) {
-.header1 {font-size: 36px;}
 }
 
 .text1 {
   text-align: left;
-  color: #161617;
+  color: var(--text1);
   margin: 8px;
-  font-size: 24px;
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
   font-weight: 600;
   line-height: 1.25;
-}
-@media screen and (max-width: 1000px) {
-.text1 {font-size: 22px;}
-}
-@media screen and (max-width: 550px) {
-.text1 {font-size: 20px;}
 }
 
 .text2 {
   text-align: left;
   color: #FFFFFF;
   margin: 8px;
-  font-size: 32px;
+  font-size: clamp(1.125rem, 0.5rem + 2.6vw, 2rem);
   font-weight: 500;
   line-height: 1.25;
-}
-@media screen and (max-width: 1000px) {
-.text2 {font-size: 24px;}
-}
-@media screen and (max-width: 550px) {
-.text2 {font-size: 18px;}
 }
 
 .university-name {
@@ -148,39 +248,29 @@ img {
 .boxText {
   text-align: left;
   margin: 8px;
-  color: #000000;
-  font-size: 32px;
+  color: var(--heading);
+  font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2rem);
   font-weight: bold;
   line-height: 1.25;
-}
-@media screen and (max-width: 550px) {
-.boxText {font-size: 24px;}
 }
 
 .bio {
   text-align: left;
-  font-size: 24px;
+  font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.5rem);
   font-weight: bold;
-  color: #1d1d1f;
+  color: var(--bio);
   line-height: 1.25;
-}
-@media screen and (max-width: 550px) {
-.bio {font-size: 20px;}
 }
 
 .bio1 {
   text-align: right;
-  font-size: 18px;
+  font-size: clamp(1rem, 0.9rem + 0.4vw, 1.125rem);
   font-weight: 400;
-  color: #565656;
-}
-@media screen and (max-width: 550px) {
-.bio1 {font-size: 16px;}
+  color: var(--bio1);
 }
 
 .box0 {
-  background: #500000;
-  /* background: #002fa7; */
+  background: var(--brand);
   width: 1080px;
   border-radius: 30px;
   margin-bottom: 16px;
@@ -192,38 +282,47 @@ img {
 }
 
 .box1 {
-  background: #ffffff;
+  background: var(--card-bg);
   margin-bottom: 16px;
   padding: 10px;
   border: 0;
   border-radius: 30px;
 }
 
-.home{
-  background: #f5f5f7;
+/* Back to Home button */
+.home {
+  background: var(--brand);
   margin-bottom: 16px;
   padding: 10px;
   border: 0;
   border-radius: 30px;
-  transition: box-shadow 0.2s, transform 0.2s;
+  transition: box-shadow 0.2s, scale 0.2s;
+}
+
+.home .bio {
+  color: #ffffff;
 }
 
 .home:hover {
   box-shadow: 0 8px 16px rgba(0,0,0,0.08), 0 1.5px 6px rgba(0,0,0,0.08);
-  transform: translateY(0px) scale(1.01);
   cursor: pointer;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .home:hover {
+    scale: 1.01;
+  }
+}
 
 .box11 {
-  background: #f5f5f7;
+  background: var(--subcard-bg);
   margin-top: 10px;
   padding: 10px;
   border: 0;
   border-radius: 20px;
-  transition: box-shadow 0.2s, transform 0.2s;
+  transition: box-shadow 0.2s;
 }
-/* Hover effect for .box11 */
+
 .box11:hover {
   box-shadow: 0 8px 16px rgba(0,0,0,0.08), 0 1.5px 6px rgba(0,0,0,0.08);
   cursor: pointer;
@@ -231,45 +330,59 @@ img {
 
 .post-date {
   text-align: right;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: normal;
   color: #999999;
   margin-top: 4px;
 }
 
+.highlight-text {
+  color: var(--highlight);
+}
 
+/* Semantic titles retain the existing card typography and spacing. */
+h3.bio {
+  margin: 0;
+}
+
+/* ---------------------------------------------------------------------------
+   Navigation
+   --------------------------------------------------------------------------- */
 .nav-container {
-    position: fixed;
-    top: 10px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 2000;
-    /* width: 90vw; */
-    max-width: 1080px;
-    pointer-events: auto;
-  }
+  position: fixed;
+  top: 10px;
+  inset-inline: 0;
+  margin-inline: auto;
+  width: fit-content;
+  z-index: 2000;
+  max-width: calc(100% - 8px);
+  pointer-events: auto;
+  /* Keeps the nav in place while the rest of the page cross-fades between pages. */
+  view-transition-name: site-nav;
+}
 
-  nav {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    border-radius: 30px;
-    border: 2px solid rgba(0, 0, 0, 0.08);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-    padding: 4px 4px;
-    transition: all 0.3s ease;
-    margin-top: 0 !important;
-  }
+nav {
+  background: var(--nav-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 30px;
+  border: 2px solid var(--nav-border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  padding: 4px 4px;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 0;
+}
 
-  nav:hover {
-    background: rgba(255, 255, 255, 0.5);
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
-  }
+nav:hover {
+  background: var(--nav-bg-hover);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
 
 nav ul {
   list-style: none;
   display: flex;
-  justify-content: center;   /* centre the whole cluster */
+  flex-wrap: wrap; /* wraps instead of overflowing at large OS text sizes */
+  justify-content: center;
   gap: 1.5rem;
   align-items: center;
   margin: 0;
@@ -278,232 +391,26 @@ nav ul {
 
 nav li {
   margin: 0;
-  /* flex: 1 1 0; */
-  /* display: flex; */
-  justify-content: center;   /* centre the button inside its flex cell */
 }
 
-      nav :is(button, .nav-link) {
-        background: none;
-        border: none;
-        color: #000000dd;
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 16px;
-        font-weight: 600;
-        padding: 8px 12px;
-        border-radius: 20px;
-        cursor: pointer;
-        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        white-space: nowrap;
-        position: relative;
-        overflow: hidden;
-      }
-
-      nav :is(button, .nav-link)::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background: rgba(0, 0, 0, 0.05);
-        border-radius: inherit;
-        opacity: 0;
-        transition: opacity 0.3s ease;
-      }
-
-      nav :is(button, .nav-link):hover::before {
-        opacity: 1;
-      }
-
-      nav :is(button, .nav-link):hover {
-        color: #500000;
-        transform: translateY(-1px);
-      }
-
-      nav :is(button, .nav-link).active {
-        /* background: #002fa7; */
-        background: #500000;
-        color: white;
-        box-shadow: 0 4px 12px rgba(19, 19, 19, 0.25);
-      }
-
-      nav :is(button, .nav-link).active::before {
-        display: none;
-      }
-
-      nav :is(button, .nav-link).active:hover {
-        background: #500000;
-        transform: translateY(-1px);
-      }
-
-
-      @media screen and (max-width: 600px) {
-        .nav-container {
-          top: 0.25rem;
-        }
-        nav {
-          margin-top: 0 !important;
-        }
-        nav ul {
-          gap: 2px;
-        }
-        
-        nav :is(button, .nav-link) {
-          font-size: 11px;
-          padding: 10px 10px;
-        }
-        
-        #dark-mode-toggle {
-          padding-left: 16px;
-          margin-left: 4px;
-        }
-      }
-
-
-      .dark-mode nav {
-        background: rgba(0, 0, 0, 0.8);
-      }
-
-      .dark-mode nav:hover {
-        background: rgba(0, 0, 0, 0.9);
-      }
-
-      .dark-mode nav :is(button, .nav-link) {
-        color: #bdbdbd;
-      }
-
-      .dark-mode nav :is(button, .nav-link):hover {
-        color: #ffffff;
-      }
-
-      .dark-mode nav :is(button, .nav-link)::before {
-        background: rgba(255, 255, 255, 0.05);
-      }
-
-      .dark-mode nav :is(button, .nav-link).active {
-        background: #ffffff;
-        color: #131313;
-        box-shadow: 0 4px 12px rgba(255, 255, 255, 0.15);
-      }
-
-      .dark-mode nav :is(button, .nav-link).active:hover {
-        background: #f0f0f0;
-      }
-
-footer {
-  flex-shrink: 0;
-  display: flex;
-  background-color: #ffffff;
-  background-size: 100%;
-  justify-content: center;
-  width: 100%;
-  margin-top: auto;
-  text-align: center;
-  font-size: 12px;
-  font-weight: 300;
-  color: #7d7d7d;
-}
-
-button {
-  background-color: #dedede;
-  color: #000000;
+nav :is(button, .nav-link) {
+  background: var(--nav-link-bg);
   border: none;
-  border-radius: 30px;
+  color: var(--nav-link);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
   padding: 8px 12px;
+  border-radius: 20px;
   cursor: pointer;
-  transition: background-color 0.1s ease;
-}
-html.dark-mode,
-body.dark-mode {
-  background-color: #000000;
-  color: #f0f0f0;
-}
-
-.dark-mode :is(button, .nav-link) {
-  background-color: #252525;
-  color: #ffffff;
-}
-
-.dark-mode .main {
-  background-color: #131313;
-  color: #f0f0f0;
-}
-
-.dark-mode .mainContainer {
-  background-color: #131313;
-  color: #f0f0f0;
-}
-
-.dark-mode .box1 {
-  background-color: #000000;
-}
-
-.dark-mode .box11 {
-  background-color: #131313;
-}
-
-.dark-mode .text1 {
-  color: #ffffff;
-}
-
-.dark-mode .boxText {
-  color: #ffffff;
-}
-
-.dark-mode .bio {
-  color: #d8d8d8;
-}
-
-.dark-mode .bio1 {
-  color: #bdbdbd;
-}
-
-.dark-mode footer {
-  background: #000000;
-  color: #9d9d9d;
-}
-
-.dark-mode header {
-background: rgba(0, 0, 0, 0.7);
-}
-
-.dark-mode nav {
-  border: 2px solid rgba(255, 255, 255, 0.1);
-}
-
-.dark-mode nav ul {
-  color: #ffffff;
-}
-
-
-/* Highlight text styling */
-.highlight-text {
-  color: #500000;
-}
-
-.dark-mode .highlight-text {
-  color: #ffffff;
-}
-
-/* Back to Home button styling */
-.home {
-  background: #500000;
-}
-
-.home .bio {
-  color: #ffffff;
-}
-
-
-.copyRight {
-  text-align: center;
-  color: #7d7d7d;
-  font-size: 12px;
-  font-weight: 300;
-  /* font-family: "arial", "helvetica", "sans-serif"; */
-  margin-top: 12px;
-  margin-bottom: 12px;
+  transition:
+    color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    translate 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
 }
 
 /* Preserve button geometry when navigation uses crawlable links. */
@@ -514,13 +421,141 @@ nav .nav-link {
   text-decoration: none;
 }
 
-@media screen and (max-width: 600px) {
-  nav .nav-link {
-    top: 1px;
+nav :is(button, .nav-link)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--nav-wash);
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+nav :is(button, .nav-link):hover::before {
+  opacity: 1;
+}
+
+nav :is(button, .nav-link):hover {
+  color: var(--nav-link-hover);
+}
+
+nav :is(button, .nav-link):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+nav .nav-link[aria-current="page"] {
+  background: var(--nav-active-bg);
+  color: var(--nav-active-text);
+  box-shadow: 0 4px 12px var(--nav-active-shadow);
+}
+
+nav .nav-link[aria-current="page"]::before {
+  display: none;
+}
+
+nav .nav-link[aria-current="page"]:hover {
+  background: var(--nav-active-hover-bg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  nav :is(button, .nav-link):hover {
+    translate: 0 -1px;
   }
 }
 
-/* Semantic titles retain the existing card typography and spacing. */
-h3.bio {
-  margin: 0;
+/* Theme toggle: both labels are in the markup; CSS shows the one for the
+   scheme you would switch to, so it stays correct without JavaScript. */
+.theme-to-light {
+  display: none;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-to-dark {
+  display: none;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-to-light {
+  display: inline;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-to-dark {
+    display: none;
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-to-light {
+    display: inline;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media screen and (max-width: 37.5em) {
+  .nav-container {
+    top: 0.25rem;
+  }
+  nav ul {
+    gap: 2px;
+  }
+  nav :is(button, .nav-link) {
+    font-size: 0.6875rem;
+    padding: 10px 10px;
+  }
+  nav .nav-link {
+    top: 1px;
+  }
+  #theme-toggle {
+    padding-left: 16px;
+    margin-left: 4px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Footer and controls
+   --------------------------------------------------------------------------- */
+footer {
+  flex-shrink: 0;
+  display: flex;
+  background-color: var(--footer-bg);
+  justify-content: center;
+  width: 100%;
+  margin-top: auto;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: #7d7d7d;
+}
+
+.copyRight {
+  text-align: center;
+  color: #7d7d7d;
+  font-size: 0.75rem;
+  font-weight: 300;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  border-radius: 30px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 0.1s ease;
+}
+
+/* ---------------------------------------------------------------------------
+   Cross-page transitions (progressive enhancement, skipped for reduced motion)
+   --------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
 }

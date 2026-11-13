@@ -11,7 +11,12 @@
       }
     </style>
     <link rel="stylesheet" href="assets/css/style.css">
-    <meta name="description" content="Explore Jiawen Wu&#x27;s publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.">
+    <meta name="color-scheme" content="light dark">
+<script>
+try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}
+</script>
+<meta name="text-scale" content="scale">
+<meta name="description" content="Explore Jiawen Wu&#x27;s publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.">
 <link rel="canonical" href="https://real-jw.github.io/research.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -62,6 +67,9 @@
   ]
 }
 </script>
+<script type="speculationrules">
+{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/assets/*"}}]}, "eagerness": "moderate"}]}
+</script>
 
   </head>
   <body>
@@ -70,10 +78,10 @@
     <ul>
       <li><a class="nav-link" href="index.html">Home</a></li>
       <li><a class="nav-link" href="aboutMe.html">About Me</a></li>
-      <li><a class="nav-link active" href="research.html" aria-current="page">Research</a></li>
+      <li><a class="nav-link" href="research.html" aria-current="page">Research</a></li>
       <li><a class="nav-link" href="blog.html">Blog</a></li>
       <li><a class="nav-link" href="contact.html">Contact</a></li>
-      <li><button id="dark-mode-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">Dark</button></li>
+      <li><button id="theme-toggle" type="button"><span class="visually-hidden">Switch to </span><span class="theme-to-dark">Dark</span><span class="theme-to-light">Light</span><span class="visually-hidden"> theme</span></button></li>
     </ul>
   </nav>
 </div>
