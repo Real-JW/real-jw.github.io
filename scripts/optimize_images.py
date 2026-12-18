@@ -4,11 +4,11 @@
 Run after replacing assets/images/ProfilePic.png or assets/images/Banna.jpg.
 The originals are kept for social previews and as download fallbacks.
 """
-from pathlib import Path
-
 from PIL import Image, ImageOps
 
-IMAGES = Path(__file__).resolve().parents[1] / 'assets' / 'images'
+from sitegen.paths import ASSETS
+
+IMAGES = ASSETS / 'images'
 VARIANTS = {
     # The profile photo renders at most 250 CSS px wide; 500 px covers 2x screens.
     'ProfilePic.png': ('profile', (250, 500)),

@@ -1,0 +1,49 @@
+# Jiawen Wu
+
+> Ph.D. Student in Department of Electrical and Computer Engineering, Texas A&M University (advised by Prof. Jeyavijayan (JV) Rajendran). Researching LLM agents and zero-knowledge proof (ZKP) acceleration. Seeking internships and full-time roles. Expected graduation: May 2028.
+
+## Key Links
+
+- Homepage: https://real-jw.github.io/
+- About & Experience: https://real-jw.github.io/aboutMe.html
+- Research & Publications: https://real-jw.github.io/research.html
+- News & Projects: https://real-jw.github.io/blog.html
+- Contact: https://real-jw.github.io/contact.html
+- Structured Profile (JSON): https://real-jw.github.io/profile.json
+- Resume (PDF): https://real-jw.github.io/assets/documents/Jiawen_Wu_Resume.pdf
+- CV (PDF): https://real-jw.github.io/assets/documents/Jiawen_Wu_CV.pdf
+- Email: mailto:realjw@tamu.edu
+- LinkedIn: https://www.linkedin.com/in/jiawen-wu-6385a828a/
+- Google Scholar: https://scholar.google.com/citations?user=5mEkf_cAAAAJ&hl=en
+- GitHub: https://github.com/Real-JW
+
+## Experience
+
+- **System Engineering Intern, Texas Instruments** (Dallas, TX, Jun 2026 – Aug 2026): I built a large language model (LLM) agent for knowledge retrieval. I also trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA and optimized inference.
+- **Research Assistant, Secure and Trustworthy Hardware (SETH) Lab, Texas A&M University** (College Station, TX, Aug 2023 – Present): I profile how zero-knowledge proofs use CPU time and memory, design hardware accelerators, and study AI agents for chip design.
+
+## Technical Skills
+
+- **Languages**: C++, Python, Verilog, Go, Rust
+- **Hardware design**: AMD Xilinx Vivado, Vitis HLS, Synopsys DC, Synopsys VCS, Synopsys LC
+- **Performance & systems**: CUDA, Intel VTune Profiler, perf, gem5, Docker
+- **AI & LLM systems**: LLM agents, Knowledge retrieval, ML inference optimization
+
+## Honors, Teaching & Service
+
+- Honor: DAC Young Fellow, Design Automation Conference (2025)
+- Teaching: Teaching Assistant, Security of Embedded Systems (ECEN 426 / ECEN 759), Texas A&M University (Fall 2024, Fall 2025). Assisted with a course for 50 in-person and 55 online students and mentored FPGA security and hardware Trojan lab projects.
+- Service: Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)
+- Service: Reviewer, IEEE Transactions on Smart Grid (TSG)
+
+## Publications
+
+- [ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads](https://arxiv.org/abs/2610.27530) (arXiv:2610.27530, 2026): We designed a processor for zero-knowledge proofs, which let people verify a claim without seeing private data. In simulation, it averaged a 9.5× speedup over UniZK on two Plonky2 benchmarks. | [Project details](https://real-jw.github.io/zkpu.html) | [BibTeX](https://real-jw.github.io/zkpu.bib)
+- [SRE: Accelerating Zero-Knowledge Proofs via Scalar Redundancy Elimination in Multi-Scalar Multiplication](https://arxiv.org/abs/2610.27452) (arXiv:2610.27452, 2026): We found a way to skip repeated calculations during proof generation. This cut runtime by 10–20% in the proof systems we tested.
+- [EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis](https://arxiv.org/abs/2608.04032) (arXiv:2608.04032, 2026): EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s. | [Project details](https://real-jw.github.io/edatracer.html) | [BibTeX](https://real-jw.github.io/edatracer.bib)
+- [Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs](https://real-jw.github.io/research.html#xmss) (Government Microcircuit Applications & Critical Technology Conference (GOMACTECH), 2026): We explored how low-cost FPGAs can accelerate the XMSS digital signature scheme.
+- [ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs](https://real-jw.github.io/research.html#chipzk) (SRC TECHCON, 2025): I presented a way to use zero-knowledge proofs to establish trust between chiplets without disclosing private information.
+- [Performance Analysis of Zero-Knowledge Proofs](https://real-jw.github.io/assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf) (IEEE International Symposium on Workload Characterization (IISWC), 2024): We profiled each stage of zero-knowledge proof systems on CPUs. Proof generation used the most memory bandwidth and benefited most from parallel execution. | [Source code](https://github.com/Saichand-Samudrala/Performance-Analysis-of-Zero-Knowledge-Proofs)
+- [ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM](https://arxiv.org/abs/2402.14152) (Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC), 2024): We designed a way to multiply large numbers directly in SRAM, reducing the number of clock cycles by 52% compared with prior designs.
+- [Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array](https://ieeexplore.ieee.org/abstract/document/10137059/) (Design, Automation & Test in Europe Conference & Exhibition (DATE), 2023): We paired a single SRAM bank with a two-dimensional array of processing elements to compute number theoretic transforms.
+- [PFDCT: An Enhanced Transport Layer Protocol for Precise Flow Control in Data Centers](https://www.mdpi.com/2079-9292/12/8/1890) (Electronics 12 (8), 2023): We developed a transport protocol that adjusts how senders handle timeouts to share data center bandwidth more fairly.

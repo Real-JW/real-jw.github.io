@@ -1,7 +1,6 @@
 theme: jekyll-theme-minimal
 exclude:
+  - src
   - scripts
-  - includes
-  - data
+  - docs
   - README.md
-  - CHANGELOG.md

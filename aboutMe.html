@@ -1,163 +1,208 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>About Jiawen Wu | Ph.D. Student at Texas A&amp;M</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" media="screen" />
-    <style>
-      img {
-        align-self: center;
-      }
-    </style>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
-<script>
-try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}
-</script>
-<meta name="text-scale" content="scale">
-<meta name="description" content="Learn about Jiawen Wu&#x27;s Ph.D. studies at Texas A&amp;M University, education, and research in ZKP hardware, hardware security, and LLM agents for EDA.">
-<link rel="canonical" href="https://real-jw.github.io/aboutMe.html">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Jiawen Wu">
-<meta property="og:title" content="About Jiawen Wu | Ph.D. Student at Texas A&amp;M">
-<meta property="og:description" content="Learn about Jiawen Wu&#x27;s Ph.D. studies at Texas A&amp;M University, education, and research in ZKP hardware, hardware security, and LLM agents for EDA.">
-<meta property="og:url" content="https://real-jw.github.io/aboutMe.html">
-<meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
-<meta property="og:image:alt" content="Jiawen Wu Profile Picture">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="About Jiawen Wu | Ph.D. Student at Texas A&amp;M">
-<meta name="twitter:description" content="Learn about Jiawen Wu&#x27;s Ph.D. studies at Texas A&amp;M University, education, and research in ZKP hardware, hardware security, and LLM agents for EDA.">
-<meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <script>
+      try {
+        const saved = localStorage.getItem('color-scheme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.style.colorScheme = saved;
+      } catch {}
+    </script>
+    <title>About Jiawen Wu | Ph.D. Student at Texas A&amp;M</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css?v=ed06c5fb9927">
+    <script defer src="assets/js/script.js?v=40ba37afd9f3"></script>
+    <meta name="text-scale" content="scale">
+    <meta name="description" content="Learn about Jiawen Wu&#x27;s Ph.D. studies at Texas A&amp;M University, education, and research in ZKP hardware, hardware security, and LLM agents for EDA.">
+    <link rel="alternate" type="application/json" href="profile.json" title="Jiawen Wu - profile and publications">
+    <link rel="alternate" type="text/markdown" href="llms.txt" title="Jiawen Wu summary for AI agents">
+    <link rel="canonical" href="https://real-jw.github.io/aboutMe.html">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Jiawen Wu">
+    <meta property="og:title" content="About Jiawen Wu | Ph.D. Student at Texas A&amp;M">
+    <meta property="og:description" content="Learn about Jiawen Wu&#x27;s Ph.D. studies at Texas A&amp;M University, education, and research in ZKP hardware, hardware security, and LLM agents for EDA.">
+    <meta property="og:url" content="https://real-jw.github.io/aboutMe.html">
+    <meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <meta property="og:image:alt" content="Jiawen Wu Profile Picture">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="About Jiawen Wu | Ph.D. Student at Texas A&amp;M">
+    <meta name="twitter:description" content="Learn about Jiawen Wu&#x27;s Ph.D. studies at Texas A&amp;M University, education, and research in ZKP hardware, hardware security, and LLM agents for EDA.">
+    <meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
+    <script type="application/ld+json">
     {
-      "@type": "WebSite",
-      "@id": "https://real-jw.github.io/#website",
-      "url": "https://real-jw.github.io/",
-      "name": "Jiawen Wu",
-      "author": {
-        "@id": "https://real-jw.github.io/#person"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://real-jw.github.io/#person",
-      "name": "Jiawen Wu",
-      "url": "https://real-jw.github.io/",
-      "jobTitle": "Ph.D. Student",
-      "description": "Jiawen Wu is a Ph.D. student at Texas A\u0026M University researching zero-knowledge proofs (ZKP), hardware accelerators, hardware security, and LLM agents for EDA.",
-      "image": "https://real-jw.github.io/assets/images/ProfilePic.png",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "Texas A\u0026M University"
-      },
-      "knowsAbout": [
-        "hardware security",
-        "computer architecture",
-        "zero-knowledge proofs (ZKP)",
-        "hardware accelerators",
-        "LLM agents for electronic design automation (EDA)"
-      ],
-      "sameAs": [
-        "https://www.linkedin.com/in/jiawen-wu-6385a828a/",
-        "https://scholar.google.com/citations?user=5mEkf_cAAAAJ\u0026hl=en",
-        "https://github.com/Real-JW"
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://real-jw.github.io/#website",
+          "url": "https://real-jw.github.io/",
+          "name": "Jiawen Wu",
+          "author": {
+            "@id": "https://real-jw.github.io/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://real-jw.github.io/#person",
+          "name": "Jiawen Wu",
+          "url": "https://real-jw.github.io/",
+          "jobTitle": "Ph.D. Student",
+          "email": "realjw@tamu.edu",
+          "description": "Jiawen Wu is a Computer Engineering Ph.D. student at Texas A\u0026M researching LLM agents for chip design and hardware acceleration for zero-knowledge proofs (ZKPs). Seeking internships and full-time roles. Expected graduation May 2028.",
+          "image": "https://real-jw.github.io/assets/images/ProfilePic.png",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Texas A\u0026M University"
+          },
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Tianjin University"
+            }
+          ],
+          "knowsAbout": [
+            "LLM agents for electronic design automation (EDA)",
+            "zero-knowledge proofs (ZKP)",
+            "hardware accelerators",
+            "hardware security",
+            "computer architecture",
+            "C++",
+            "Python",
+            "Verilog",
+            "Go",
+            "Rust",
+            "AMD Xilinx Vivado",
+            "Vitis HLS",
+            "Synopsys DC",
+            "Synopsys VCS",
+            "Synopsys LC",
+            "CUDA",
+            "Intel VTune Profiler",
+            "perf",
+            "gem5",
+            "Docker",
+            "LLM agents",
+            "Knowledge retrieval",
+            "ML inference optimization"
+          ],
+          "award": [
+            "DAC Young Fellow, Design Automation Conference (2025)"
+          ],
+          "hasOccupation": [
+            {
+              "@type": "Occupation",
+              "name": "System Engineering Intern",
+              "description": "I built a large language model (LLM) agent for knowledge retrieval. I also trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA and optimized inference.",
+              "occupationLocation": {
+                "@type": "Place",
+                "name": "Dallas, TX"
+              }
+            },
+            {
+              "@type": "Occupation",
+              "name": "Research Assistant",
+              "description": "I profile how zero-knowledge proofs use CPU time and memory, design hardware accelerators, and study AI agents for chip design.",
+              "occupationLocation": {
+                "@type": "Place",
+                "name": "College Station, TX"
+              }
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/jiawen-wu-6385a828a/",
+            "https://scholar.google.com/citations?user=5mEkf_cAAAAJ\u0026hl=en",
+            "https://github.com/Real-JW"
+          ]
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://real-jw.github.io/aboutMe.html#webpage",
+          "url": "https://real-jw.github.io/aboutMe.html",
+          "name": "About Jiawen Wu | Ph.D. Student at Texas A\u0026M",
+          "description": "Learn about Jiawen Wu's Ph.D. studies at Texas A\u0026M University, education, and research in ZKP hardware, hardware security, and LLM agents for EDA.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://real-jw.github.io/#website"
+          },
+          "mainEntity": {
+            "@id": "https://real-jw.github.io/#person"
+          }
+        }
       ]
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": "https://real-jw.github.io/aboutMe.html#webpage",
-      "url": "https://real-jw.github.io/aboutMe.html",
-      "name": "About Jiawen Wu | Ph.D. Student at Texas A\u0026M",
-      "description": "Learn about Jiawen Wu's Ph.D. studies at Texas A\u0026M University, education, and research in ZKP hardware, hardware security, and LLM agents for EDA.",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@id": "https://real-jw.github.io/#website"
-      },
-      "mainEntity": {
-        "@id": "https://real-jw.github.io/#person"
-      }
     }
-  ]
-}
-</script>
-<script type="speculationrules">
-{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/assets/*"}}]}, "eagerness": "moderate"}]}
-</script>
-
+    </script>
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}
+    </script>
   </head>
-  <body>
-    <div id='nav-container'><div class="nav-container">
-  <nav class="pill-nav" aria-label="Main navigation">
-    <ul>
-      <li><a class="nav-link" href="index.html">Home</a></li>
-      <li><a class="nav-link" href="aboutMe.html" aria-current="page">About Me</a></li>
-      <li><a class="nav-link" href="research.html">Research</a></li>
-      <li><a class="nav-link" href="blog.html">Blog</a></li>
-      <li><a class="nav-link" href="contact.html">Contact</a></li>
-      <li><button id="theme-toggle" type="button"><span class="visually-hidden">Switch to </span><span class="theme-to-dark">Dark</span><span class="theme-to-light">Light</span><span class="visually-hidden"> theme</span></button></li>
-    </ul>
-  </nav>
-</div>
-</div>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="aboutMe.html" aria-current="page">About<span> Me</span></a>
+      <a class="nav-link" href="research.html">Research</a>
+      <a class="nav-link" href="blog.html">Blog</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <button id="theme-toggle" type="button" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M21 13A9.1 9.1 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/>
+          <g class="sun">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+          </g>
+        </svg>
+      </button>
+    </nav>
+    <main id="main" tabindex="-1">
+      <picture class="banner">
+        <source type="image/webp" srcset="assets/images/banner-720.webp 720w, assets/images/banner-1080.webp 1080w, assets/images/banner-1620.webp 1620w, assets/images/banner-2160.webp 2160w" sizes="(max-width: 1112px) calc(100vw - 32px), 1080px">
+        <img src="assets/images/banner-1080.jpg" srcset="assets/images/banner-720.jpg 720w, assets/images/banner-1080.jpg 1080w, assets/images/banner-1620.jpg 1620w, assets/images/banner-2160.jpg 2160w" sizes="(max-width: 1112px) calc(100vw - 32px), 1080px" alt="Jiawen Wu in front of red flowers" width="1080" height="720" fetchpriority="high">
+      </picture>
+      <section id="about">
+        <h1>About Me</h1>
+        <div class="card prose" id="about-text">
 
-    <main class="main">
-      <div class="mainContainer">
-        <div class="dataContainer">
-          <picture>
-            <source type="image/webp" srcset="assets/images/banner-720.webp 720w, assets/images/banner-1080.webp 1080w, assets/images/banner-1620.webp 1620w, assets/images/banner-2160.webp 2160w" sizes="(max-width: 1100px) calc(100vw - 20px), 1080px">
-            <img class="banner" src="assets/images/banner-1080.jpg" srcset="assets/images/banner-720.jpg 720w, assets/images/banner-1080.jpg 1080w, assets/images/banner-1620.jpg 1620w, assets/images/banner-2160.jpg 2160w" sizes="(max-width: 1100px) calc(100vw - 20px), 1080px" alt="Banna" width="1080" height="720" fetchpriority="high">
-          </picture>
-
-          <div id='education-container'><div class="box1">
-  <h2 class="boxText">
-    Education
-  </h2>
-  <div id="education-list">
-    <div class="box11"><h3 class="bio">Ph.D. in Computer Engineering, <span class="university-name">Texas A&amp;M University</span></h3><div class="bio1">College Station, TX<br>Aug 2023 – Jun 2028 (Expected)</div></div>
-<div class="box11"><h3 class="bio">B.S. in Electrical Engineering, <span class="university-name">Tianjin University</span></h3><div class="bio1">Tianjin, China<br>Aug 2019 – Jun 2023</div></div>
-  </div>
-</div>
-</div>
-
-          <div class="box1">
-            <a href="aboutMe.html" style="text-decoration: none;">
-              <div id='about-summary-container'><h1 class="boxText">
-  About Me
-</h1>
-<div class="box11">
-  <div class="text1" id="about-text">
-    Hi there! Welcome to Jiawen's homepage.<br><br>
-I am a Ph.D. Student in the Department of Electrical and Computer Engineering at <span class="highlight-text">Texas A&amp;M University</span>, advised by Prof. Jeyavijayan (JV) Rajendran. I began my doctoral studies in Fall 2023.<br><br>
-My research interests are focused on <span class="highlight-text">hardware security</span>, <span class="highlight-text">computer architecture</span>, <span class="highlight-text">zero-knowledge proofs (ZKP)</span>, <span class="highlight-text">hardware accelerators</span>, <span class="highlight-text">LLM agents for electronic design automation (EDA)</span>, and their intersections.<br><br>
-I serve as a reviewer for IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), IEEE PES Transactions on Smart Grid.<br>
-  </div>
-</div>
-
-</div>
-            </a>
-          </div>
-
-          <a href="./index.html" style="text-decoration: none;">
-            <div class="home">
-              <div class="bio" style="text-align: center;">
-                Back to Home
-              </div>
-            </div>
-          </a>
+          <p>I am a Ph.D. Student in the Department of Electrical and Computer Engineering at <span class="highlight">Texas A&amp;M University</span>, advised by Prof. Jeyavijayan (JV) Rajendran. I expect to graduate in May 2028.</p>
+          <p>I’m seeking internships and full-time roles in LLM agents and zero-knowledge proof (ZKP) acceleration. You can reach me at <a href="mailto:realjw@tamu.edu">realjw@tamu.edu</a> or see my <a href="assets/documents/Jiawen_Wu_Resume.pdf">résumé</a> and <a href="assets/documents/Jiawen_Wu_CV.pdf">CV</a>.</p>
+          <p>My research focuses on <span class="highlight">LLM agents for electronic design automation (EDA)</span>, <span class="highlight">zero-knowledge proofs (ZKP)</span>, <span class="highlight">hardware accelerators</span>, <span class="highlight">hardware security</span>, and <span class="highlight">computer architecture</span>.</p>
+          <p>In summer 2026, I interned at <span class="highlight">Texas Instruments</span> in Dallas. I built an LLM agent for knowledge retrieval and optimized inference for digital signal processing models.</p>
+          <p>I started my Ph.D. in Fall 2023. I serve as a reviewer for IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) and IEEE Transactions on Smart Grid (TSG).</p>
         </div>
-      </div>
-
-      <div id='footer-container'><footer>
-  <div class="copyRight">&copy; <span id="copyright-year">2026</span> Jiawen Wu &ensp; (<i>Last Update: <span id="last-update">October 2026</span></i>)</div>
-</footer>
-</div>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <div class="card"><h3>Ph.D. in Computer Engineering, <span class="university-name">Texas A&amp;M University</span></h3><p class="meta">College Station, TX · Aug 2023 – May 2028 (Expected)</p></div>
+        <div class="card"><h3>B.S. in Electrical and Computer Engineering, <span class="university-name">Tianjin University</span></h3><p class="meta">Tianjin, China · Aug 2019 – Jun 2023</p></div>
+      </section>
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="card"><h3>System Engineering Intern, Texas Instruments</h3><p>I built a large language model (LLM) agent for knowledge retrieval. I also trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA and optimized inference.</p><p class="meta">Dallas, TX · Jun 2026 – Aug 2026</p></div>
+        <div class="card"><h3>Research Assistant, Secure and Trustworthy Hardware (SETH) Lab, Texas A&amp;M University</h3><p>I profile how zero-knowledge proofs use CPU time and memory, design hardware accelerators, and study AI agents for chip design.</p><p class="meta">College Station, TX · Aug 2023 – Present</p></div>
+      </section>
+      <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skill-list">
+          <div class="card"><h3>Languages</h3><p>C++, Python, Verilog, Go, Rust</p></div>
+          <div class="card"><h3>Hardware design</h3><p>AMD Xilinx Vivado, Vitis HLS, Synopsys DC, Synopsys VCS, Synopsys LC</p></div>
+          <div class="card"><h3>Performance &amp; systems</h3><p>CUDA, Intel VTune Profiler, perf, gem5, Docker</p></div>
+          <div class="card"><h3>AI &amp; LLM systems</h3><p>LLM agents, Knowledge retrieval, ML inference optimization</p></div>
+        </div>
+      </section>
+      <section id="credentials">
+        <h2>Honors, Teaching &amp; Service</h2>
+        <div class="card"><h3>DAC Young Fellow, Design Automation Conference (2025)</h3></div>
+        <div class="card"><h3>Teaching Assistant, Security of Embedded Systems (ECEN 426 / ECEN 759)</h3><p>Assisted with a course for 50 in-person and 55 online students and mentored FPGA security and hardware Trojan lab projects.</p><p class="meta">Texas A&amp;M University · Fall 2024, Fall 2025</p></div>
+        <div class="card"><h3>Peer Review</h3><p>Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD); Reviewer, IEEE Transactions on Smart Grid (TSG)</p></div>
+      </section>
+      <a class="back-link" href="index.html">Back to Home</a>
     </main>
-    <script src="assets/js/script.js"></script>
+    <footer>
+      <small>&copy; <span id="copyright-year">2026</span> Jiawen Wu &middot; Updated December 2026</small>
+      <a href="#top">Back to top</a>
+    </footer>
   </body>
 </html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <script>
+      try {
+        const saved = localStorage.getItem('color-scheme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.style.colorScheme = saved;
+      } catch {}
+    </script>
+    <title>{{title}}</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="{{stylesheet}}">
+    <script defer src="{{site-script}}"></script>
+    {{metadata}}
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    {{nav}}
+    <main id="main" tabindex="-1">
+      {{content}}
+    </main>
+    {{footer}}
+  </body>
+</html>

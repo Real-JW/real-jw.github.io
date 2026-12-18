@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <script>
+      try {
+        const saved = localStorage.getItem('color-scheme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.style.colorScheme = saved;
+      } catch {}
+    </script>
+    <title>EDATracer | Helping AI agents follow the evidence in chip designs</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css?v=ed06c5fb9927">
+    <script defer src="assets/js/script.js?v=40ba37afd9f3"></script>
+    <meta name="text-scale" content="scale">
+    <meta name="description" content="EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.">
+    <link rel="alternate" type="application/json" href="profile.json" title="Jiawen Wu - profile and publications">
+    <link rel="alternate" type="text/markdown" href="llms.txt" title="Jiawen Wu summary for AI agents">
+    <link rel="canonical" href="https://real-jw.github.io/edatracer.html">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Jiawen Wu">
+    <meta property="og:title" content="EDATracer | Helping AI agents follow the evidence in chip designs">
+    <meta property="og:description" content="EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.">
+    <meta property="og:url" content="https://real-jw.github.io/edatracer.html">
+    <meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <meta property="og:image:alt" content="Jiawen Wu Profile Picture">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="EDATracer | Helping AI agents follow the evidence in chip designs">
+    <meta name="twitter:description" content="EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.">
+    <meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <meta name="citation_title" content="EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis">
+    <meta name="citation_author" content="Phat Tieu">
+    <meta name="citation_author" content="Sayanti Jana">
+    <meta name="citation_author" content="Matthew DeLorenzo">
+    <meta name="citation_author" content="Jiawen Wu">
+    <meta name="citation_author" content="Narendran Srinivasan">
+    <meta name="citation_author" content="Srinivas Shakkottai">
+    <meta name="citation_author" content="Jiang Hu">
+    <meta name="citation_author" content="Jeyavijayan Rajendran">
+    <meta name="citation_publication_date" content="2026">
+    <meta name="citation_arxiv_id" content="2608.04032">
+    <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2608.04032">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://real-jw.github.io/#website",
+          "url": "https://real-jw.github.io/",
+          "name": "Jiawen Wu",
+          "author": {
+            "@id": "https://real-jw.github.io/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://real-jw.github.io/#person",
+          "name": "Jiawen Wu",
+          "url": "https://real-jw.github.io/"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://real-jw.github.io/edatracer.html#webpage",
+          "url": "https://real-jw.github.io/edatracer.html",
+          "name": "EDATracer | Helping AI agents follow the evidence in chip designs",
+          "description": "EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://real-jw.github.io/#website"
+          },
+          "about": {
+            "@id": "https://real-jw.github.io/research.html#edatracer"
+          },
+          "author": {
+            "@id": "https://real-jw.github.io/#person"
+          },
+          "citation": "https://arxiv.org/html/2608.04032v1"
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#edatracer",
+          "name": "EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis",
+          "datePublished": "2026",
+          "description": "EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.",
+          "genre": "Preprint",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Phat Tieu"
+            },
+            {
+              "@type": "Person",
+              "name": "Sayanti Jana"
+            },
+            {
+              "@type": "Person",
+              "name": "Matthew DeLorenzo"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Narendran Srinivasan"
+            },
+            {
+              "@type": "Person",
+              "name": "Srinivas Shakkottai"
+            },
+            {
+              "@type": "Person",
+              "name": "Jiang Hu"
+            },
+            {
+              "@type": "Person",
+              "name": "Jeyavijayan Rajendran"
+            }
+          ],
+          "url": "https://arxiv.org/abs/2608.04032",
+          "identifier": "arXiv:2608.04032"
+        }
+      ]
+    }
+    </script>
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="aboutMe.html">About<span> Me</span></a>
+      <a class="nav-link" href="research.html" aria-current="location">Research</a>
+      <a class="nav-link" href="blog.html">Blog</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <button id="theme-toggle" type="button" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M21 13A9.1 9.1 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/>
+          <g class="sun">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+          </g>
+        </svg>
+      </button>
+    </nav>
+    <main id="main" tabindex="-1">
+      <section>
+        <h1>EDATracer</h1>
+        <div class="card prose">
+          <h2>Helping AI agents follow the evidence in chip designs</h2>
+          <p>An engineer investigating a timing problem might start with a tool report, follow a signal through a netlist, then look up the original source code. The same signal can have different names at each step. A search for one name can miss the connection.</p>
+          <p>EDATracer combines a graph of the relationships between files and design elements with a search index that finds passages by meaning. An agent can follow those links, retrieve the relevant evidence, and decide whether it needs another search before answering.</p>
+        </div>
+        <div class="card prose">
+          <h2>How we tested it</h2>
+          <p>We assembled 2,787 open-source chip designs and wrote 90 questions, split equally between factual, statistical, and reasoning tasks. Human reviewers scored answers against a reference. An answer passed with a score of at least 8 out of 10.</p>
+          <p>Across the three Claude models tested with both tools, EDATracer’s first-try pass rate averaged 7.2 percentage points above Claude Code’s. The size of the improvement depended on the model.</p>
+        </div>
+      </section>
+      <section id="results">
+        <h2>First-try pass rate</h2>
+        <div class="card prose">
+          <p>For each Claude model, we compared the percentage of questions each tool answered successfully on its first attempt.</p>
+          <p class="meta"><a href="https://arxiv.org/html/2608.04032v1">Table 1 and evaluation metrics</a></p>
+        </div>
+        <div class="card">
+              <h3>Overall pass@1 on 90 questions with Claude Opus 4.7</h3>
+              <div class="metric-list"><div class="metric-row"><span class="metric-label">EDATracer</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 94.4%"></div></div><strong class="metric-value">94.4%</strong></div><div class="metric-row"><span class="metric-label">Claude Code</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 81.7%"></div></div><strong class="metric-value">81.7%</strong></div><div class="metric-row"><span class="metric-label">Cursor</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 75.8%"></div></div><strong class="metric-value">75.8%</strong></div></div>
+              <p class="meta">With Opus, EDATracer achieved its highest pass rate and led Claude Code by 12.7 percentage points.</p>
+            </div>
+        <div class="card">
+              <h3>Overall pass@1 on 90 questions with Claude Sonnet 4.6</h3>
+              <div class="metric-list"><div class="metric-row"><span class="metric-label">EDATracer</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 89.3%"></div></div><strong class="metric-value">89.3%</strong></div><div class="metric-row"><span class="metric-label">Claude Code</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 88.4%"></div></div><strong class="metric-value">88.4%</strong></div><div class="metric-row"><span class="metric-label">Cursor</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 85.8%"></div></div><strong class="metric-value">85.8%</strong></div></div>
+              <p class="meta">With Sonnet, the gap between EDATracer and Claude Code narrowed to 0.9 percentage points.</p>
+            </div>
+        <div class="card">
+              <h3>Overall pass@1 on 90 questions with Claude Haiku 4.5</h3>
+              <div class="metric-list"><div class="metric-row"><span class="metric-label">EDATracer</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 80.0%"></div></div><strong class="metric-value">80%</strong></div><div class="metric-row"><span class="metric-label">Claude Code</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 72.0%"></div></div><strong class="metric-value">72%</strong></div><div class="metric-row"><span class="metric-label">Cursor</span><div class="metric-track" aria-hidden="true"><div class="metric-bar" style="width: 75.6%"></div></div><strong class="metric-value">75.6%</strong></div></div>
+              <p class="meta">With Haiku, Cursor ranked second. EDATracer led Cursor by 4.4 percentage points.</p>
+            </div>
+      </section>
+      <section id="publication">
+        <h2>Publication</h2>
+        <article class="card">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2608.04032">EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis</a></h3>
+          <p class="meta">Phat Tieu, Sayanti Jana, Matthew DeLorenzo, <strong>Jiawen Wu</strong>, Narendran Srinivasan, Srinivas Shakkottai, Jiang Hu, and Jeyavijayan Rajendran<br><i>arXiv:2608.04032, 2026 (preprint)</i></p>
+          <div class="resources">
+            <a href="edatracer.bib" download>BibTeX</a>
+            <a href="mailto:realjw@tamu.edu?subject=EDATracer">Email Jiawen Wu</a>
+          </div>
+        </article>
+      </section>
+      <a class="back-link" href="research.html#edatracer">Back to Research</a>
+    </main>
+    <footer>
+      <small>&copy; <span id="copyright-year">2026</span> Jiawen Wu &middot; Updated December 2026</small>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>

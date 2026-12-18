@@ -1,0 +1,21 @@
+@page { size: letter; margin: 48pt 53pt; }
+body { font: 10.7pt/12.2pt "Nimbus Roman", "Times New Roman", serif; margin: 0; color: black; }
+h1 { font-size: 25pt; line-height: 31pt; text-align: center; margin: 0 0 7pt; }
+address { text-align: center; font-style: normal; white-space: nowrap; }
+a { text-decoration: none; color: inherit; }
+h2 { text-transform: uppercase; font-size: 12pt; line-height: 15pt; border-bottom: .65pt solid; padding-bottom: 1pt; margin: 9pt 0 3pt; }
+header + h2 { margin-top: 5pt; }
+p, ul { margin: 0; }
+ul { padding-left: 10.5pt; }
+li { break-inside: avoid; text-wrap: pretty; }
+li::marker { font-size: 10pt; content: "•  "; }
+li + li { margin-top: 2pt; }
+.row { display: flex; justify-content: space-between; gap: 5pt; }
+.row > :last-child { flex-shrink: 0; text-align: right; }
+.talks .row > :last-child { width: 114pt; }
+section + section { margin-top: 5pt; }
+section > ul { margin-top: 2pt; }
+.education + .education { margin-top: 4pt; }
+.education ul { margin-top: 2pt; }
+.second { break-before: page; }
+.second h2:first-child { margin-top: 0; }

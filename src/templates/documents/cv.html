@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{name}}'s CV</title>
+<style>
+{{print-style}}
+</style>
+</head>
+<body>
+<header>
+  <h1>{{name}}</h1>
+  <address>188 Bizzell St, WEB 102, College Station, TX, 77843 &nbsp;|&nbsp; <a href="mailto:{{email}}">{{email}}</a> &nbsp;|&nbsp; <a href="tel:+19797212011">(979) 721-2011</a> &nbsp;|&nbsp; <a href="{{website}}">real-jw.github.io</a></address>
+</header>
+<h2>Education</h2>
+{{education}}
+<h2>Publications</h2>
+<ul>
+  {{publications}}
+</ul>
+<h2>Professional Development</h2>
+<ul class="talks">
+  <li><div class="row"><span>Poster: ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs, <i>GCRI Summit</i>, 2025.</span><span>College Station, TX</span></div></li>
+  <li><div class="row"><span>Talk &amp; poster: ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs, <i>SRC TECHCON</i>, 2025.</span><span>Austin, TX</span></div></li>
+  <li><div class="row"><span>Poster: Performance Analysis of Zero-Knowledge Proofs, <i>Design Automation Conference (DAC)</i>, 2025.</span><span>San Francisco, CA</span></div></li>
+  <li><div class="row"><span>Poster: Performance Analysis of Zero-Knowledge Proofs, <i>Defense TechConnect Innovation Summit</i>, 2024.</span><span>Austin, TX</span></div></li>
+  <li><div class="row"><span>Poster: Performance Analysis of Zero-Knowledge Proofs, <i>GCRI Summit</i>, 2024.</span><span>College Station, TX</span></div></li>
+</ul>
+<h2>Service</h2>
+<ul>
+  <li><div class="row"><span>Reviewer for <i>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</i>.</span><span>2025</span></div></li>
+  <li><div class="row"><span>Reviewer for <i>IEEE Transactions on Smart Grid (TSG)</i>.</span><span>2025</span></div></li>
+</ul>
+
+<div class="second">
+<h2>Experiences</h2>
+<section>
+  <div class="row"><strong>{{intern-title}}</strong><span>{{intern-period}}</span></div>
+  <i>{{intern-company}}, {{intern-location}}</i>
+  <ul>
+    <li>Trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA.</li>
+    <li>Optimized inference for the DSP models.</li>
+    <li>Developed a large language model (LLM) agent for knowledge retrieval.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><strong>Research Assistant | ZKP Acceleration Software / Hardware Co-Design</strong><span>Aug 2023 – Present</span></div>
+  <i>Secure and Trustworthy Hardware (SETH) Lab, Texas A&amp;M University, College Station, TX</i>
+  <ul>
+    <li>Profiled zero-knowledge proof (ZKP) protocols on CPUs to identify microarchitectural bottlenecks, memory requirements, and opportunities for parallel execution.</li>
+    <li>Co-designed a processing-in-memory architecture and data representations for modular multiplication.</li>
+    <li>Implemented and simulated designs across CPU, FPGA, and ASIC platforms.</li>
+    <li>Co-authored EDATracer, an LLM agent framework for analyzing chip design files, logs, netlists, and reports.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><strong>Research Assistant | NTT Hardware Accelerator for PQC/FHE</strong><span>Dec 2022 – Jun 2023</span></div>
+  <i>Institute of Computing Technology, Chinese Academy of Sciences, Beijing, China</i>
+  <ul>
+    <li>Designed a memory partitioning and coefficient assignment scheme to eliminate pipeline stalls in number theoretic transform (NTT) accelerators across polynomial lengths, moduli, and processing element counts.</li>
+    <li>Validated conflict-free memory access and estimated cycle counts through FPGA and ASIC simulations.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><strong>Research Assistant | Data Center Network Congestion Control</strong><span>Apr 2021 – Apr 2022</span></div>
+  <i>School of Microelectronics, Tianjin University, Tianjin, China</i>
+  <ul>
+    <li>Built a fat-tree data center network in ns-3 and compared TCP NewReno, DCTCP, L2DCT, and ICTCP.</li>
+    <li>Proposed PFDCT, a sender-side algorithm that prioritizes packet timeouts and improved fairness by 20%.</li>
+  </ul>
+</section>
+<h2>Projects</h2>
+<section>
+  <div class="row"><strong>Sparse CNN Inference Hardware Accelerator Design</strong><span>Dec 2022 – Jun 2023</span></div>
+  <i>School of Microelectronics, Tianjin University, Tianjin, China</i>
+  <ul>
+    <li>Implemented sparse encoding with per-channel expansion on a Xilinx FPGA using AMD Vitis HLS.</li>
+    <li>Achieved up to 3.08× speedup and 2.3× energy efficiency on VGG compared with the dense CNN accelerator.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><strong>Automatic Management of Devices for Robotic Applications</strong><span>Jul 2022 – Aug 2022</span></div>
+  <i>Department of Computer Science, The University of Hong Kong, Remote</i>
+  <ul><li>Designed a device pool that lets multiple ROS applications request devices automatically.</li></ul>
+</section>
+<section>
+  <div class="row"><strong>Sobel Edge Detection Hardware Accelerator Design</strong><span>Mar 2022 – Jun 2022</span></div>
+  <i>School of Microelectronics, Tianjin University, Tianjin, China</i>
+  <ul><li>Implemented Sobel edge detection on a Xilinx Zynq FPGA using high-level synthesis.</li></ul>
+</section>
+<section>
+  <div class="row"><strong>Design of a 2.4 GHz RF Power Amplifier in CMOS</strong><span>Sep 2021 – Dec 2021</span></div>
+  <i>School of Microelectronics, Tianjin University, Tianjin, China</i>
+  <ul><li>Designed a three-stage differential amplifier in SMIC 180 nm CMOS with 26.67 dBm maximum output power and 21.06% power-added efficiency.</li></ul>
+</section>
+<h2>Teaching Experience</h2>
+<section>
+  <div class="row"><strong>Teaching Assistant | Security of Embedded Systems (ECEN 426 / ECEN 759)</strong><span>Fall 2024, Fall 2025</span></div>
+  <i>Department of Electrical and Computer Engineering, Texas A&amp;M University, College Station, TX</i>
+  <ul>
+    <li>Assisted Prof. Jeyavijayan Rajendran with a course for 50 in-person and 55 online students.</li>
+    <li>Mentored lab projects on temporal thermal covert channels in FPGAs and hardware Trojan detection.</li>
+  </ul>
+</section>
+<h2>Technical Skills</h2>
+<p><strong>Programming Languages:</strong> {{languages}}.</p>
+<p><strong>Tools:</strong> {{tools}}.</p>
+</div>
+</body>
+</html>

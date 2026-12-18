@@ -1,0 +1,173 @@
+{
+  "publications": [
+    {
+      "title": "ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads",
+      "authors": [
+        "Jonathan Ku",
+        "Changchun Zhou",
+        "Jiawen Wu",
+        "Sangouk Jeon",
+        "Cong Guo",
+        "Yuzhe Fu",
+        "Bowen Duan",
+        "Dongsuk Jeon",
+        "JV Rajendran",
+        "Yiran Chen",
+        "Hai Li"
+      ],
+      "venue": "arXiv:2610.27530",
+      "url": "https://arxiv.org/abs/2610.27530",
+      "type": "preprint",
+      "id": "zkpu",
+      "year": "2026",
+      "summary": "We designed a processor for zero-knowledge proofs, which let people verify a claim without seeing private data. In simulation, it averaged a 9.5× speedup over UniZK on two Plonky2 benchmarks.",
+      "shortTitle": "ZKPU"
+    },
+    {
+      "title": "SRE: Accelerating Zero-Knowledge Proofs via Scalar Redundancy Elimination in Multi-Scalar Multiplication",
+      "authors": [
+        "Jonathan Ku",
+        "Guanglei Zhou",
+        "Jiawen Wu",
+        "Junyao Zhang",
+        "Haoxuan Shan",
+        "Changchun Zhou",
+        "JV Rajendran",
+        "Yiran Chen",
+        "Hai Li"
+      ],
+      "venue": "arXiv:2610.27452",
+      "url": "https://arxiv.org/abs/2610.27452",
+      "type": "preprint",
+      "id": "sre",
+      "year": "2026",
+      "summary": "We found a way to skip repeated calculations during proof generation. This cut runtime by 10–20% in the proof systems we tested."
+    },
+    {
+      "title": "EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis",
+      "authors": [
+        "Phat Tieu",
+        "Sayanti Jana",
+        "Matthew DeLorenzo",
+        "Jiawen Wu",
+        "Narendran Srinivasan",
+        "Srinivas Shakkottai",
+        "Jiang Hu",
+        "Jeyavijayan Rajendran"
+      ],
+      "venue": "arXiv:2608.04032",
+      "url": "https://arxiv.org/abs/2608.04032",
+      "type": "preprint",
+      "id": "edatracer",
+      "year": "2026",
+      "summary": "EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.",
+      "shortTitle": "EDATracer"
+    },
+    {
+      "title": "Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs",
+      "authors": [
+        "Joshua Ennis",
+        "Jiawen Wu",
+        "Jeyavijayan Rajendran"
+      ],
+      "venue": "Government Microcircuit Applications & Critical Technology Conference (GOMACTECH)",
+      "url": "",
+      "type": "conference",
+      "id": "xmss",
+      "year": "2026",
+      "summary": "We explored how low-cost FPGAs can accelerate the XMSS digital signature scheme."
+    },
+    {
+      "title": "ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs",
+      "authors": [
+        "Jiawen Wu",
+        "Jeyavijayan Rajendran"
+      ],
+      "venue": "SRC TECHCON",
+      "url": "",
+      "type": "presentation",
+      "id": "chipzk",
+      "year": "2025",
+      "summary": "I presented a way to use zero-knowledge proofs to establish trust between chiplets without disclosing private information."
+    },
+    {
+      "title": "Performance Analysis of Zero-Knowledge Proofs",
+      "authors": [
+        "Saichand Samudrala",
+        "Jiawen Wu",
+        "Chen Chen",
+        "Haoxuan Shan",
+        "Jonathan Ku",
+        "Yiran Chen",
+        "Jeyavijayan Rajendran"
+      ],
+      "venue": "IEEE International Symposium on Workload Characterization (IISWC)",
+      "url": "assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf",
+      "type": "conference",
+      "id": "zkp-performance",
+      "year": "2024",
+      "summary": "We profiled each stage of zero-knowledge proof systems on CPUs. Proof generation used the most memory bandwidth and benefited most from parallel execution.",
+      "code": "https://github.com/Saichand-Samudrala/Performance-Analysis-of-Zero-Knowledge-Proofs"
+    },
+    {
+      "title": "ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM",
+      "authors": [
+        "Jonathan Ku",
+        "Junyao Zhang",
+        "Haoxuan Shan",
+        "Saichand Samudrala",
+        "Jiawen Wu",
+        "Qilin Zheng",
+        "Ziru Li",
+        "Jeyavijayan Rajendran",
+        "Yiran Chen"
+      ],
+      "venue": "Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC)",
+      "url": "https://arxiv.org/abs/2402.14152",
+      "type": "conference",
+      "id": "modsram",
+      "year": "2024",
+      "summary": "We designed a way to multiply large numbers directly in SRAM, reducing the number of clock cycles by 52% compared with prior designs."
+    },
+    {
+      "title": "Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array",
+      "authors": [
+        "Jianan Mu",
+        "Huajie Tan",
+        "Jiawen Wu",
+        "Haotian Lu",
+        "Chip-Hong Chang",
+        "Shuai Chen",
+        "Shengwen Liang",
+        "Jing Ye",
+        "Huawei Li",
+        "Xiaowei Li"
+      ],
+      "venue": "Design, Automation & Test in Europe Conference & Exhibition (DATE)",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10137059/",
+      "type": "conference",
+      "id": "ntt",
+      "year": "2023",
+      "summary": "We paired a single SRAM bank with a two-dimensional array of processing elements to compute number theoretic transforms."
+    },
+    {
+      "title": "PFDCT: An Enhanced Transport Layer Protocol for Precise Flow Control in Data Centers",
+      "authors": [
+        "Zhuo Li",
+        "Huiyan Wang",
+        "Xiangdong Yi",
+        "Xinyi Zhang",
+        "Jiawen Wu",
+        "Yubin Zhang",
+        "Peng Luo",
+        "Kaihua Liu"
+      ],
+      "venue": "Electronics 12 (8)",
+      "url": "https://www.mdpi.com/2079-9292/12/8/1890",
+      "type": "journal",
+      "id": "pfdct",
+      "year": "2023",
+      "summary": "We developed a transport protocol that adjusts how senders handle timeouts to share data center bandwidth more fairly."
+    }
+  ]
+}

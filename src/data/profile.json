@@ -1,0 +1,133 @@
+{
+  "personal": {
+    "name": "Jiawen Wu",
+    "email": "realjw@tamu.edu",
+    "university": "Texas A&M University",
+    "location": "WEB 102, College Station, TX, USA",
+    "title": "Ph.D. Student",
+    "department": "Department of Electrical and Computer Engineering",
+    "advisor": "Prof. Jeyavijayan (JV) Rajendran",
+    "startDate": "Fall 2023",
+    "expectedGraduation": "May 2028",
+    "researchInterests": [
+      "LLM agents for electronic design automation (EDA)",
+      "zero-knowledge proofs (ZKP)",
+      "hardware accelerators",
+      "hardware security",
+      "computer architecture"
+    ],
+    "reviewer": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) and IEEE Transactions on Smart Grid (TSG)",
+    "profileImage": "assets/images/ProfilePic.png",
+    "bannerImage": "assets/images/Banna.jpg",
+    "availability": "Seeking internships and full-time roles",
+    "field": "Computer Engineering",
+    "cv": "assets/documents/Jiawen_Wu_CV.pdf",
+    "targetAreas": [
+      "LLM agents",
+      "zero-knowledge proof (ZKP) acceleration"
+    ],
+    "resume": "assets/documents/Jiawen_Wu_Resume.pdf"
+  },
+  "education": [
+    {
+      "degree": "Ph.D. in Computer Engineering",
+      "institution": "Texas A&M University",
+      "location": "College Station, TX",
+      "period": "Aug 2023",
+      "current": true
+    },
+    {
+      "degree": "B.S. in Electrical and Computer Engineering",
+      "institution": "Tianjin University",
+      "location": "Tianjin, China",
+      "period": "Aug 2019 – Jun 2023"
+    }
+  ],
+  "socialMedia": [
+    {
+      "platform": "Email",
+      "url": "mailto:realjw@tamu.edu",
+      "icon": "email",
+      "display": "Email"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jiawen-wu-6385a828a/",
+      "icon": "linkedin",
+      "display": "LinkedIn"
+    },
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=5mEkf_cAAAAJ&hl=en",
+      "icon": "scholar",
+      "display": "Google Scholar"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/Real-JW",
+      "icon": "github",
+      "display": "GitHub"
+    }
+  ],
+  "lastUpdated": "2026-12-18",
+  "experience": [
+    {
+      "title": "System Engineering Intern",
+      "organization": "Texas Instruments",
+      "location": "Dallas, TX",
+      "period": "Jun 2026 – Aug 2026",
+      "detail": "I built a large language model (LLM) agent for knowledge retrieval. I also trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA and optimized inference."
+    },
+    {
+      "title": "Research Assistant",
+      "organization": "Secure and Trustworthy Hardware (SETH) Lab, Texas A&M University",
+      "location": "College Station, TX",
+      "period": "Aug 2023 – Present",
+      "detail": "I profile how zero-knowledge proofs use CPU time and memory, design hardware accelerators, and study AI agents for chip design."
+    }
+  ],
+  "skills": {
+    "Languages": [
+      "C++",
+      "Python",
+      "Verilog",
+      "Go",
+      "Rust"
+    ],
+    "Hardware design": [
+      "AMD Xilinx Vivado",
+      "Vitis HLS",
+      "Synopsys DC",
+      "Synopsys VCS",
+      "Synopsys LC"
+    ],
+    "Performance & systems": [
+      "CUDA",
+      "Intel VTune Profiler",
+      "perf",
+      "gem5",
+      "Docker"
+    ],
+    "AI & LLM systems": [
+      "LLM agents",
+      "Knowledge retrieval",
+      "ML inference optimization"
+    ]
+  },
+  "honors": [
+    "DAC Young Fellow, Design Automation Conference (2025)"
+  ],
+  "teaching": [
+    {
+      "role": "Teaching Assistant",
+      "course": "Security of Embedded Systems (ECEN 426 / ECEN 759)",
+      "institution": "Texas A&M University",
+      "period": "Fall 2024, Fall 2025",
+      "detail": "Assisted with a course for 50 in-person and 55 online students and mentored FPGA security and hardware Trojan lab projects."
+    }
+  ],
+  "service": [
+    "Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
+    "Reviewer, IEEE Transactions on Smart Grid (TSG)"
+  ]
+}

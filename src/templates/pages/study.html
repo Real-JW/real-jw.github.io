@@ -1,0 +1,33 @@
+<section>
+  <h1>{{short-title}}</h1>
+  <div class="card prose">
+    <h2>{{headline}}</h2>
+    <p>{{context}}</p>
+    <p>{{approach}}</p>
+  </div>
+  <div class="card prose">
+    <h2>How we tested it</h2>
+    <p>{{method}}</p>
+    <p>{{takeaway}}</p>
+  </div>
+</section>
+<section id="results">
+  <h2>{{results-title}}</h2>
+  <div class="card prose">
+    <p>{{results-description}}</p>
+    <p class="meta"><a href="{{results-source}}">{{source-label}}</a></p>
+  </div>
+  {{series}}
+</section>
+<section id="publication">
+  <h2>Publication</h2>
+  <article class="card">
+    <h3><a class="paper-link" href="{{paper-url}}">{{paper-title}}</a></h3>
+    <p class="meta">{{authors}}<br><i>{{venue}}, {{paper-year}} (preprint)</i></p>
+    <div class="resources">
+      <a href="{{bib}}" download>BibTeX</a>
+      <a href="{{social-email}}?subject={{subject}}">Email {{name}}</a>
+    </div>
+  </article>
+</section>
+<a class="back-link" href="research.html#{{paper-id}}">Back to Research</a>

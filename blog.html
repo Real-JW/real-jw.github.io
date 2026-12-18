@@ -1,132 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Jiawen Wu&#x27;s Blog | Research News &amp; Projects</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" media="screen" />
-    <style>
-      img {
-        align-self: center;
-      }
-    </style>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
-<script>
-try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}
-</script>
-<meta name="text-scale" content="scale">
-<meta name="description" content="Research news and projects from Jiawen Wu, a Texas A&amp;M Ph.D. student working on ZKP hardware, hardware security, and LLM agents for EDA.">
-<link rel="canonical" href="https://real-jw.github.io/blog.html">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Jiawen Wu">
-<meta property="og:title" content="Jiawen Wu&#x27;s Blog | Research News &amp; Projects">
-<meta property="og:description" content="Research news and projects from Jiawen Wu, a Texas A&amp;M Ph.D. student working on ZKP hardware, hardware security, and LLM agents for EDA.">
-<meta property="og:url" content="https://real-jw.github.io/blog.html">
-<meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
-<meta property="og:image:alt" content="Jiawen Wu Profile Picture">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Jiawen Wu&#x27;s Blog | Research News &amp; Projects">
-<meta name="twitter:description" content="Research news and projects from Jiawen Wu, a Texas A&amp;M Ph.D. student working on ZKP hardware, hardware security, and LLM agents for EDA.">
-<meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <script>
+      try {
+        const saved = localStorage.getItem('color-scheme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.style.colorScheme = saved;
+      } catch {}
+    </script>
+    <title>Jiawen Wu | Research News &amp; Projects</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css?v=ed06c5fb9927">
+    <script defer src="assets/js/script.js?v=40ba37afd9f3"></script>
+    <meta name="text-scale" content="scale">
+    <meta name="description" content="Research news and projects from Jiawen Wu, a Texas A&amp;M Ph.D. student working on ZKP hardware, hardware security, and LLM agents for EDA.">
+    <link rel="alternate" type="application/json" href="profile.json" title="Jiawen Wu - profile and publications">
+    <link rel="alternate" type="text/markdown" href="llms.txt" title="Jiawen Wu summary for AI agents">
+    <link rel="canonical" href="https://real-jw.github.io/blog.html">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jiawen Wu">
+    <meta property="og:title" content="Jiawen Wu | Research News &amp; Projects">
+    <meta property="og:description" content="Research news and projects from Jiawen Wu, a Texas A&amp;M Ph.D. student working on ZKP hardware, hardware security, and LLM agents for EDA.">
+    <meta property="og:url" content="https://real-jw.github.io/blog.html">
+    <meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <meta property="og:image:alt" content="Jiawen Wu Profile Picture">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Jiawen Wu | Research News &amp; Projects">
+    <meta name="twitter:description" content="Research news and projects from Jiawen Wu, a Texas A&amp;M Ph.D. student working on ZKP hardware, hardware security, and LLM agents for EDA.">
+    <meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
+    <script type="application/ld+json">
     {
-      "@type": "WebSite",
-      "@id": "https://real-jw.github.io/#website",
-      "url": "https://real-jw.github.io/",
-      "name": "Jiawen Wu",
-      "author": {
-        "@id": "https://real-jw.github.io/#person"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://real-jw.github.io/#person",
-      "name": "Jiawen Wu",
-      "url": "https://real-jw.github.io/"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://real-jw.github.io/blog.html#webpage",
-      "url": "https://real-jw.github.io/blog.html",
-      "name": "Jiawen Wu's Blog | Research News \u0026 Projects",
-      "description": "Research news and projects from Jiawen Wu, a Texas A\u0026M Ph.D. student working on ZKP hardware, hardware security, and LLM agents for EDA.",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@id": "https://real-jw.github.io/#website"
-      },
-      "about": {
-        "@id": "https://real-jw.github.io/#person"
-      }
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://real-jw.github.io/#website",
+          "url": "https://real-jw.github.io/",
+          "name": "Jiawen Wu",
+          "author": {
+            "@id": "https://real-jw.github.io/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://real-jw.github.io/#person",
+          "name": "Jiawen Wu",
+          "url": "https://real-jw.github.io/"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://real-jw.github.io/blog.html#webpage",
+          "url": "https://real-jw.github.io/blog.html",
+          "name": "Jiawen Wu | Research News \u0026 Projects",
+          "description": "Research news and projects from Jiawen Wu, a Texas A\u0026M Ph.D. student working on ZKP hardware, hardware security, and LLM agents for EDA.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://real-jw.github.io/#website"
+          },
+          "about": {
+            "@id": "https://real-jw.github.io/#person"
+          }
+        }
+      ]
     }
-  ]
-}
-</script>
-<script type="speculationrules">
-{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/assets/*"}}]}, "eagerness": "moderate"}]}
-</script>
-
+    </script>
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}
+    </script>
   </head>
-  <body>
-    <div id='nav-container'><div class="nav-container">
-  <nav class="pill-nav" aria-label="Main navigation">
-    <ul>
-      <li><a class="nav-link" href="index.html">Home</a></li>
-      <li><a class="nav-link" href="aboutMe.html">About Me</a></li>
-      <li><a class="nav-link" href="research.html">Research</a></li>
-      <li><a class="nav-link" href="blog.html" aria-current="page">Blog</a></li>
-      <li><a class="nav-link" href="contact.html">Contact</a></li>
-      <li><button id="theme-toggle" type="button"><span class="visually-hidden">Switch to </span><span class="theme-to-dark">Dark</span><span class="theme-to-light">Light</span><span class="visually-hidden"> theme</span></button></li>
-    </ul>
-  </nav>
-</div>
-</div>
-
-    <main class="main">
-      <div class="mainContainer">
-        <div class="dataContainer">
-          <div id='blog-posts-container'><div class="box1">
-  <h1 class="boxText">
-    Blog
-  </h1>
-  <div id="blog-posts-list">
-    <div class="box11"><h3 class="bio">Our paper on XMSS Hardware Acceleration on Low-Cost FPGA is accepted by GOMACTECH 2026!</h3><div class="post-date">March 2026</div></div>
-<div class="box11"><h3 class="bio">I present my work on ChipZK at SRC TECHCON 2025 in Austin, TX!</h3><div class="post-date">September 2025</div></div>
-<div class="box11"><h3 class="bio">I start serving as a reviewer for IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) and IEEE PES Transactions on Smart Grid (TSG)! I am excited to contribute to the peer review process and help advance research in this important field.</h3><div class="post-date">August 2025</div></div>
-<div class="box11"><h3 class="bio">I am selected as a DAC Young Fellow 2025 and attend the conference in San Francisco, CA!</h3><div class="post-date">June 2025</div></div>
-<a href="assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf" style="text-decoration: none;"><div class="box11"><h3 class="bio">Our paper on Performance Analysis of Zero-Knowledge Proofs got accepted by IEEE IISWC 2024!</h3><div class="post-date">August 2024</div></div></a>
-<a href="https://arxiv.org/abs/2402.14152" style="text-decoration: none;"><div class="box11"><h3 class="bio">Our paper ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM got accepted by IEEE/ACM DAC 2024!</h3><div class="post-date">March 2024</div></div></a>
-<a href="assets/documents/GhostResNet.pdf" style="text-decoration: none;"><div class="box11"><h3 class="bio">Image classification using a hybrid of ResNet 50 and GhostNet</h3><div class="post-date">December 2023</div></div></a>
-<a href="assets/documents/Temp.pdf" style="text-decoration: none;"><div class="box11"><h3 class="bio">Measuring body temperature with face recognition</h3><div class="post-date">November 2023</div></div></a>
-<a href="assets/documents/FPGA.pdf" style="text-decoration: none;"><div class="box11"><h3 class="bio">An approach to license plate recognition system on FPGA</h3><div class="post-date">October 2023</div></div></a>
-<a href="https://github.com/Real-JW/ROS2-with-ResNet-in-Docker" style="text-decoration: none;"><div class="box11"><h3 class="bio">A ResNet18 image classification with ROS2 in Docker</h3><div class="post-date">September 2023</div></div></a>
-<a href="https://github.com/Real-JW/2022_TJU_Python_Homework" style="text-decoration: none;"><div class="box11"><h3 class="bio">The final homework for class Modern Programming Techniques</h3><div class="post-date">December 2022</div></div></a>
-<a href="https://portal.real-jw.repl.co/" style="text-decoration: none;"><div class="box11"><h3 class="bio">A blockchain project on web using Ethereum Rinkeby test network</h3><div class="post-date">June 2022</div></div></a>
-<a href="https://opensea.io/Real-JW" style="text-decoration: none;"><div class="box11"><h3 class="bio">Minted my own NFTs on OpenSea</h3><div class="post-date">May 2022</div></div></a>
-  </div>
-</div>
-</div>
-
-          <a href="./index.html" style="text-decoration: none;">
-            <div class="home">
-              <div class="bio" style="text-align: center;">
-                Back to Home
-              </div>
-            </div>
-          </a>
-        </div>
-      </div>
-
-      <div id='footer-container'><footer>
-  <div class="copyRight">&copy; <span id="copyright-year">2026</span> Jiawen Wu &ensp; (<i>Last Update: <span id="last-update">October 2026</span></i>)</div>
-</footer>
-</div>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="aboutMe.html">About<span> Me</span></a>
+      <a class="nav-link" href="research.html">Research</a>
+      <a class="nav-link" href="blog.html" aria-current="page">Blog</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <button id="theme-toggle" type="button" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M21 13A9.1 9.1 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/>
+          <g class="sun">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+          </g>
+        </svg>
+      </button>
+    </nav>
+    <main id="main" tabindex="-1">
+      <section id="news">
+        <h1>News</h1>
+        <a class="card" href="research.html#zkpu"><h3>Our ZKPU and SRE preprints explore two ways to speed up zero-knowledge proofs.</h3><p class="meta">October 2026</p></a>
+        <a class="card" href="research.html#edatracer"><h3>We released the EDATracer preprint on AI agents for chip design analysis.</h3><p class="meta">August 2026</p></a>
+        <a class="card" href="aboutMe.html#experience"><h3>I joined Texas Instruments in Dallas as a System Engineering Intern.</h3><p class="meta">June 2026</p></a>
+        <a class="card" href="research.html#xmss"><h3>GOMACTECH 2026 accepted our paper on accelerating XMSS on low-cost FPGAs.</h3><p class="meta">March 2026</p></a>
+        <a class="card" href="research.html#chipzk"><h3>I presented ChipZK at SRC TECHCON in Austin, Texas.</h3><p class="meta">September 2025</p></a>
+        <div class="card"><h3>I began reviewing for IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems and IEEE Transactions on Smart Grid.</h3><p class="meta">August 2025</p></div>
+        <div class="card"><h3>I attended the Design Automation Conference in San Francisco as a DAC Young Fellow.</h3><p class="meta">June 2025</p></div>
+        <a class="card" href="assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf"><h3>IEEE IISWC accepted our paper on the performance of zero-knowledge proofs.</h3><p class="meta">August 2024</p></a>
+        <a class="card" href="https://arxiv.org/abs/2402.14152"><h3>The Design Automation Conference accepted our paper on ModSRAM.</h3><p class="meta">March 2024</p></a>
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <a class="card" href="assets/documents/GhostResNet.pdf"><h3>Image classification with ResNet-50 and GhostNet</h3><p class="meta">December 2023</p></a>
+        <a class="card" href="assets/documents/Temp.pdf"><h3>Body temperature measurement with face recognition</h3><p class="meta">November 2023</p></a>
+        <a class="card" href="assets/documents/FPGA.pdf"><h3>FPGA-based license plate recognition</h3><p class="meta">October 2023</p></a>
+        <a class="card" href="https://github.com/Real-JW/ROS2-with-ResNet-in-Docker"><h3>ResNet-18 image classification with ROS 2 and Docker</h3><p class="meta">September 2023</p></a>
+        <a class="card" href="https://github.com/Real-JW/2022_TJU_Python_Homework"><h3>Modern Programming Techniques course project in Python</h3><p class="meta">December 2022</p></a>
+        <div class="card"><h3>Blockchain web application on the Ethereum Rinkeby test network</h3><p class="meta">June 2022</p></div>
+        <a class="card" href="https://opensea.io/Real-JW"><h3>Digital artwork on OpenSea</h3><p class="meta">May 2022</p></a>
+      </section>
+      <a class="back-link" href="index.html">Back to Home</a>
     </main>
-    <script src="assets/js/script.js"></script>
+    <footer>
+      <small>&copy; <span id="copyright-year">2026</span> Jiawen Wu &middot; Updated December 2026</small>
+      <a href="#top">Back to top</a>
+    </footer>
   </body>
 </html>

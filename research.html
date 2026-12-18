@@ -1,184 +1,591 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Jiawen Wu&#x27;s Research | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" media="screen" />
-    <style>
-      img {
-        align-self: center;
-      }
-    </style>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
-<script>
-try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}
-</script>
-<meta name="text-scale" content="scale">
-<meta name="description" content="Explore Jiawen Wu&#x27;s publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.">
-<link rel="canonical" href="https://real-jw.github.io/research.html">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Jiawen Wu">
-<meta property="og:title" content="Jiawen Wu&#x27;s Research | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA">
-<meta property="og:description" content="Explore Jiawen Wu&#x27;s publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.">
-<meta property="og:url" content="https://real-jw.github.io/research.html">
-<meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
-<meta property="og:image:alt" content="Jiawen Wu Profile Picture">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Jiawen Wu&#x27;s Research | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA">
-<meta name="twitter:description" content="Explore Jiawen Wu&#x27;s publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.">
-<meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <script>
+      try {
+        const saved = localStorage.getItem('color-scheme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.style.colorScheme = saved;
+      } catch {}
+    </script>
+    <title>Jiawen Wu&#x27;s Research | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css?v=ed06c5fb9927">
+    <script defer src="assets/js/script.js?v=40ba37afd9f3"></script>
+    <meta name="text-scale" content="scale">
+    <meta name="description" content="Explore Jiawen Wu&#x27;s publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.">
+    <link rel="alternate" type="application/json" href="profile.json" title="Jiawen Wu - profile and publications">
+    <link rel="alternate" type="text/markdown" href="llms.txt" title="Jiawen Wu summary for AI agents">
+    <link rel="canonical" href="https://real-jw.github.io/research.html">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jiawen Wu">
+    <meta property="og:title" content="Jiawen Wu&#x27;s Research | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA">
+    <meta property="og:description" content="Explore Jiawen Wu&#x27;s publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.">
+    <meta property="og:url" content="https://real-jw.github.io/research.html">
+    <meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <meta property="og:image:alt" content="Jiawen Wu Profile Picture">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Jiawen Wu&#x27;s Research | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA">
+    <meta name="twitter:description" content="Explore Jiawen Wu&#x27;s publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.">
+    <meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
+    <script type="application/ld+json">
     {
-      "@type": "WebSite",
-      "@id": "https://real-jw.github.io/#website",
-      "url": "https://real-jw.github.io/",
-      "name": "Jiawen Wu",
-      "author": {
-        "@id": "https://real-jw.github.io/#person"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://real-jw.github.io/#person",
-      "name": "Jiawen Wu",
-      "url": "https://real-jw.github.io/"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://real-jw.github.io/research.html#webpage",
-      "url": "https://real-jw.github.io/research.html",
-      "name": "Jiawen Wu's Research | ZKP Hardware, Hardware Security \u0026 LLM Agents for EDA",
-      "description": "Explore Jiawen Wu's publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@id": "https://real-jw.github.io/#website"
-      },
-      "about": {
-        "@id": "https://real-jw.github.io/#person"
-      }
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://real-jw.github.io/#website",
+          "url": "https://real-jw.github.io/",
+          "name": "Jiawen Wu",
+          "author": {
+            "@id": "https://real-jw.github.io/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://real-jw.github.io/#person",
+          "name": "Jiawen Wu",
+          "url": "https://real-jw.github.io/"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://real-jw.github.io/research.html#webpage",
+          "url": "https://real-jw.github.io/research.html",
+          "name": "Jiawen Wu's Research | ZKP Hardware, Hardware Security \u0026 LLM Agents for EDA",
+          "description": "Explore Jiawen Wu's publications and research in zero-knowledge proofs (ZKP), hardware security, cryptographic hardware acceleration, and LLM agents for EDA.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://real-jw.github.io/#website"
+          },
+          "about": {
+            "@id": "https://real-jw.github.io/#person"
+          },
+          "hasPart": [
+            {
+              "@id": "https://real-jw.github.io/research.html#zkpu"
+            },
+            {
+              "@id": "https://real-jw.github.io/research.html#sre"
+            },
+            {
+              "@id": "https://real-jw.github.io/research.html#edatracer"
+            },
+            {
+              "@id": "https://real-jw.github.io/research.html#xmss"
+            },
+            {
+              "@id": "https://real-jw.github.io/research.html#chipzk"
+            },
+            {
+              "@id": "https://real-jw.github.io/research.html#zkp-performance"
+            },
+            {
+              "@id": "https://real-jw.github.io/research.html#modsram"
+            },
+            {
+              "@id": "https://real-jw.github.io/research.html#ntt"
+            },
+            {
+              "@id": "https://real-jw.github.io/research.html#pfdct"
+            }
+          ]
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#zkpu",
+          "name": "ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads",
+          "datePublished": "2026",
+          "description": "We designed a processor for zero-knowledge proofs, which let people verify a claim without seeing private data. In simulation, it averaged a 9.5× speedup over UniZK on two Plonky2 benchmarks.",
+          "genre": "Preprint",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Jonathan Ku"
+            },
+            {
+              "@type": "Person",
+              "name": "Changchun Zhou"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Sangouk Jeon"
+            },
+            {
+              "@type": "Person",
+              "name": "Cong Guo"
+            },
+            {
+              "@type": "Person",
+              "name": "Yuzhe Fu"
+            },
+            {
+              "@type": "Person",
+              "name": "Bowen Duan"
+            },
+            {
+              "@type": "Person",
+              "name": "Dongsuk Jeon"
+            },
+            {
+              "@type": "Person",
+              "name": "JV Rajendran"
+            },
+            {
+              "@type": "Person",
+              "name": "Yiran Chen"
+            },
+            {
+              "@type": "Person",
+              "name": "Hai Li"
+            }
+          ],
+          "url": "https://arxiv.org/abs/2610.27530",
+          "identifier": "arXiv:2610.27530"
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#sre",
+          "name": "SRE: Accelerating Zero-Knowledge Proofs via Scalar Redundancy Elimination in Multi-Scalar Multiplication",
+          "datePublished": "2026",
+          "description": "We found a way to skip repeated calculations during proof generation. This cut runtime by 10–20% in the proof systems we tested.",
+          "genre": "Preprint",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Jonathan Ku"
+            },
+            {
+              "@type": "Person",
+              "name": "Guanglei Zhou"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Junyao Zhang"
+            },
+            {
+              "@type": "Person",
+              "name": "Haoxuan Shan"
+            },
+            {
+              "@type": "Person",
+              "name": "Changchun Zhou"
+            },
+            {
+              "@type": "Person",
+              "name": "JV Rajendran"
+            },
+            {
+              "@type": "Person",
+              "name": "Yiran Chen"
+            },
+            {
+              "@type": "Person",
+              "name": "Hai Li"
+            }
+          ],
+          "url": "https://arxiv.org/abs/2610.27452",
+          "identifier": "arXiv:2610.27452"
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#edatracer",
+          "name": "EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis",
+          "datePublished": "2026",
+          "description": "EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.",
+          "genre": "Preprint",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Phat Tieu"
+            },
+            {
+              "@type": "Person",
+              "name": "Sayanti Jana"
+            },
+            {
+              "@type": "Person",
+              "name": "Matthew DeLorenzo"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Narendran Srinivasan"
+            },
+            {
+              "@type": "Person",
+              "name": "Srinivas Shakkottai"
+            },
+            {
+              "@type": "Person",
+              "name": "Jiang Hu"
+            },
+            {
+              "@type": "Person",
+              "name": "Jeyavijayan Rajendran"
+            }
+          ],
+          "url": "https://arxiv.org/abs/2608.04032",
+          "identifier": "arXiv:2608.04032"
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#xmss",
+          "name": "Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs",
+          "datePublished": "2026",
+          "description": "We explored how low-cost FPGAs can accelerate the XMSS digital signature scheme.",
+          "genre": "Conference paper",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Joshua Ennis"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Jeyavijayan Rajendran"
+            }
+          ],
+          "isPartOf": {
+            "@type": "CreativeWork",
+            "name": "Government Microcircuit Applications \u0026 Critical Technology Conference (GOMACTECH)"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://real-jw.github.io/research.html#chipzk",
+          "name": "ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs",
+          "datePublished": "2025",
+          "description": "I presented a way to use zero-knowledge proofs to establish trust between chiplets without disclosing private information.",
+          "genre": "Talk and poster",
+          "author": [
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Jeyavijayan Rajendran"
+            }
+          ],
+          "isPartOf": {
+            "@type": "CreativeWork",
+            "name": "SRC TECHCON"
+          }
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#zkp-performance",
+          "name": "Performance Analysis of Zero-Knowledge Proofs",
+          "datePublished": "2024",
+          "description": "We profiled each stage of zero-knowledge proof systems on CPUs. Proof generation used the most memory bandwidth and benefited most from parallel execution.",
+          "genre": "Conference paper",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Saichand Samudrala"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Chen Chen"
+            },
+            {
+              "@type": "Person",
+              "name": "Haoxuan Shan"
+            },
+            {
+              "@type": "Person",
+              "name": "Jonathan Ku"
+            },
+            {
+              "@type": "Person",
+              "name": "Yiran Chen"
+            },
+            {
+              "@type": "Person",
+              "name": "Jeyavijayan Rajendran"
+            }
+          ],
+          "url": "https://real-jw.github.io/assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf",
+          "hasPart": {
+            "@type": "SoftwareSourceCode",
+            "codeRepository": "https://github.com/Saichand-Samudrala/Performance-Analysis-of-Zero-Knowledge-Proofs"
+          },
+          "isPartOf": {
+            "@type": "CreativeWork",
+            "name": "IEEE International Symposium on Workload Characterization (IISWC)"
+          }
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#modsram",
+          "name": "ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM",
+          "datePublished": "2024",
+          "description": "We designed a way to multiply large numbers directly in SRAM, reducing the number of clock cycles by 52% compared with prior designs.",
+          "genre": "Conference paper",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Jonathan Ku"
+            },
+            {
+              "@type": "Person",
+              "name": "Junyao Zhang"
+            },
+            {
+              "@type": "Person",
+              "name": "Haoxuan Shan"
+            },
+            {
+              "@type": "Person",
+              "name": "Saichand Samudrala"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Qilin Zheng"
+            },
+            {
+              "@type": "Person",
+              "name": "Ziru Li"
+            },
+            {
+              "@type": "Person",
+              "name": "Jeyavijayan Rajendran"
+            },
+            {
+              "@type": "Person",
+              "name": "Yiran Chen"
+            }
+          ],
+          "url": "https://arxiv.org/abs/2402.14152",
+          "isPartOf": {
+            "@type": "CreativeWork",
+            "name": "Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC)"
+          }
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#ntt",
+          "name": "Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array",
+          "datePublished": "2023",
+          "description": "We paired a single SRAM bank with a two-dimensional array of processing elements to compute number theoretic transforms.",
+          "genre": "Conference paper",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Jianan Mu"
+            },
+            {
+              "@type": "Person",
+              "name": "Huajie Tan"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Haotian Lu"
+            },
+            {
+              "@type": "Person",
+              "name": "Chip-Hong Chang"
+            },
+            {
+              "@type": "Person",
+              "name": "Shuai Chen"
+            },
+            {
+              "@type": "Person",
+              "name": "Shengwen Liang"
+            },
+            {
+              "@type": "Person",
+              "name": "Jing Ye"
+            },
+            {
+              "@type": "Person",
+              "name": "Huawei Li"
+            },
+            {
+              "@type": "Person",
+              "name": "Xiaowei Li"
+            }
+          ],
+          "url": "https://ieeexplore.ieee.org/abstract/document/10137059/",
+          "isPartOf": {
+            "@type": "CreativeWork",
+            "name": "Design, Automation \u0026 Test in Europe Conference \u0026 Exhibition (DATE)"
+          }
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://real-jw.github.io/research.html#pfdct",
+          "name": "PFDCT: An Enhanced Transport Layer Protocol for Precise Flow Control in Data Centers",
+          "datePublished": "2023",
+          "description": "We developed a transport protocol that adjusts how senders handle timeouts to share data center bandwidth more fairly.",
+          "genre": "Journal article",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Zhuo Li"
+            },
+            {
+              "@type": "Person",
+              "name": "Huiyan Wang"
+            },
+            {
+              "@type": "Person",
+              "name": "Xiangdong Yi"
+            },
+            {
+              "@type": "Person",
+              "name": "Xinyi Zhang"
+            },
+            {
+              "@id": "https://real-jw.github.io/#person"
+            },
+            {
+              "@type": "Person",
+              "name": "Yubin Zhang"
+            },
+            {
+              "@type": "Person",
+              "name": "Peng Luo"
+            },
+            {
+              "@type": "Person",
+              "name": "Kaihua Liu"
+            }
+          ],
+          "url": "https://www.mdpi.com/2079-9292/12/8/1890",
+          "isPartOf": {
+            "@type": "CreativeWork",
+            "name": "Electronics 12 (8)"
+          }
+        }
+      ]
     }
-  ]
-}
-</script>
-<script type="speculationrules">
-{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/assets/*"}}]}, "eagerness": "moderate"}]}
-</script>
-
+    </script>
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}
+    </script>
   </head>
-  <body>
-    <div id='nav-container'><div class="nav-container">
-  <nav class="pill-nav" aria-label="Main navigation">
-    <ul>
-      <li><a class="nav-link" href="index.html">Home</a></li>
-      <li><a class="nav-link" href="aboutMe.html">About Me</a></li>
-      <li><a class="nav-link" href="research.html" aria-current="page">Research</a></li>
-      <li><a class="nav-link" href="blog.html">Blog</a></li>
-      <li><a class="nav-link" href="contact.html">Contact</a></li>
-      <li><button id="theme-toggle" type="button"><span class="visually-hidden">Switch to </span><span class="theme-to-dark">Dark</span><span class="theme-to-light">Light</span><span class="visually-hidden"> theme</span></button></li>
-    </ul>
-  </nav>
-</div>
-</div>
-
-    <main class="main">
-      <div class="mainContainer">
-        <div class="dataContainer">
-          <div id='publications-container'><div class="box1">
-  <h2 class="boxText">
-    Publications
-  </h2>
-  <div id="publications-list">
-    <a href="https://arxiv.org/abs/2608.04032" style="text-decoration: none;"><div class="box11"><h3 class="bio">EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis</h3><div class="bio1">Phat Tieu, Sayanti Jana, Matthew DeLorenzo, <strong>Jiawen Wu</strong>, Narendran Srinivasan, Srinivas Shakkottai, Jiang Hu, Jeyavijayan Rajendran<br><i>arXiv preprint arXiv:2608.04032, 2026</i></div></div></a>
-<div class="box11"><h3 class="bio">Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs</h3><div class="bio1">Joshua Ennis, <strong>Jiawen Wu</strong>, Jeyavijayan Rajendran<br><i>Government Microcircuit Applications &amp; Critical Technology Conference (GOMACTECH), 2026</i></div></div>
-<div class="box11"><h3 class="bio">ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs</h3><div class="bio1"><strong>Jiawen Wu</strong>, Jeyavijayan Rajendran<br><i>SRC TECHCON, 2025</i></div></div>
-<a href="assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf" style="text-decoration: none;"><div class="box11"><h3 class="bio">Performance Analysis of Zero-Knowledge Proofs</h3><div class="bio1">Saichand Samudrala, <strong>Jiawen Wu</strong>, Chen Chen, Haoxuan Shan, Jonathan Ku, Yiran Chen, Jeyavijayan Rajendran<br><i>IEEE International Symposium on Workload Characterization (IISWC), 2024</i></div></div></a>
-<a href="https://arxiv.org/abs/2402.14152" style="text-decoration: none;"><div class="box11"><h3 class="bio">ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM</h3><div class="bio1">Jonathan Ku, Junyao Zhang, Haoxuan Shan, Saichand Samudrala, <strong>Jiawen Wu</strong>, Qilin Zheng, Ziru Li, Jeyavijayan Rajendran, and Yiran Chen<br><i>Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC), 2024</i></div></div></a>
-<a href="https://ieeexplore.ieee.org/abstract/document/10137059/" style="text-decoration: none;"><div class="box11"><h3 class="bio">Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array</h3><div class="bio1">Jianan Mu, Huajie Tan, <strong>Jiawen Wu</strong>, Haotian Lu, Chip-Hong Chang, Shuai Chen, Shengwen Liang, Jing Ye, Huawei Li, Xiaowei Li<br><i>Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE), 2023</i></div></div></a>
-<a href="https://www.mdpi.com/2079-9292/12/8/1890" style="text-decoration: none;"><div class="box11"><h3 class="bio">PFDCT: An Enhanced Transport Layer Protocol for Precise Flow Control in Data Centers</h3><div class="bio1">Zhuo Li, Huiyan Wang, Xiangdong Yi, Xinyi Zhang, <strong>Jiawen Wu</strong>, Yubin Zhang, Peng Luo, Kaihua Liu<br><i>Electronics 12 (8), 2023</i></div></div></a>
-  </div>
-</div>
-</div>
-
-          <div class="box1">
-            <a href="research.html" style="text-decoration: none;">
-              <h1 class="boxText">
-                Research
-              </h1>
-            </a>
-            <a href = "https://seth.engr.tamu.edu/" style="text-decoration: none;">
-              <div class="box11">
-                <div class="bio">
-                  Zero-Knowledge Proofs (ZKP) Hardware, Hardware Security &amp; LLM Agents for EDA
-                </div>
-                <div class="bio1">
-                  Department of Electrical and Computer Engineering, Texas A&M University
-                </div>
-              </div>
-            </a>
-            <a href = "http://sme.tju.edu.cn/" style="text-decoration: none;">
-              <div class="box11">
-                <div class="bio">
-                  Sparse Neural Network Hardware Accelerator Design
-                </div>
-                <div class="bio1">
-                  School of Microelectronics, Tianjin University
-                </div>
-              </div>
-            </a>
-            <a href = "http://www.ict.cas.cn/" style="text-decoration: none;">
-              <div class="box11">
-                <div class="bio">
-                  Post-Quantum Cryptography NTT Hardware Accelerator Design
-                </div>
-                <div class="bio1">
-                  State Key Laboratory of Computer Architecture, Institute of Computing Technology, Chinese Academy of Sciences
-                </div>
-              </div>
-            </a>
-            <a href = "https://www.cs.hku.hk/" style="text-decoration: none;">
-              <div class="box11">
-                <div class="bio">
-                  Automatic Management of Devices for Robotic Applications
-                </div>
-                <div class="bio1">
-                  Department of Computer Science, The University of Hong Kong
-                </div>
-              </div>
-            </a>
-            <a href = "http://sme.tju.edu.cn/" style="text-decoration: none;">
-              <div class="box11">
-                <div class="bio">
-                  Analysis of Data Center Network Congestion Control Solution
-                  </div>
-                  <div class="bio1">
-                  School of Microelectronics, Tianjin University
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <a href = "./index.html" style="text-decoration: none;">
-            <div class="home">
-              <div class="bio" style="text-align: center;">
-                Back to Home
-              </div>
-            </div>
-          </a>
-        </div>
-      </div>
-
-      <div id='footer-container'><footer>
-  <div class="copyRight">&copy; <span id="copyright-year">2026</span> Jiawen Wu &ensp; (<i>Last Update: <span id="last-update">October 2026</span></i>)</div>
-</footer>
-</div>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="aboutMe.html">About<span> Me</span></a>
+      <a class="nav-link" href="research.html" aria-current="page">Research</a>
+      <a class="nav-link" href="blog.html">Blog</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <button id="theme-toggle" type="button" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M21 13A9.1 9.1 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/>
+          <g class="sun">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+          </g>
+        </svg>
+      </button>
+    </nav>
+    <main id="main" tabindex="-1">
+      <section id="publications">
+        <h1>Publications</h1>
+        <article class="card" id="zkpu">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2610.27530">ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads</a></h3>
+          <p>We designed a processor for zero-knowledge proofs, which let people verify a claim without seeing private data. In simulation, it averaged a 9.5× speedup over UniZK on two Plonky2 benchmarks.</p>
+          <p class="meta">Jonathan Ku, Changchun Zhou, <strong>Jiawen Wu</strong>, Sangouk Jeon, Cong Guo, Yuzhe Fu, Bowen Duan, Dongsuk Jeon, JV Rajendran, Yiran Chen, and Hai Li<br><i>arXiv:2610.27530 (preprint), 2026</i></p>
+          <div class="resources"><a href="zkpu.html" aria-label="Project details for ZKPU">Project details</a> <a href="zkpu.bib" aria-label="Download BibTeX for ZKPU" download>BibTeX</a></div>
+        </article>
+        <article class="card" id="sre">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2610.27452">SRE: Accelerating Zero-Knowledge Proofs via Scalar Redundancy Elimination in Multi-Scalar Multiplication</a></h3>
+          <p>We found a way to skip repeated calculations during proof generation. This cut runtime by 10–20% in the proof systems we tested.</p>
+          <p class="meta">Jonathan Ku, Guanglei Zhou, <strong>Jiawen Wu</strong>, Junyao Zhang, Haoxuan Shan, Changchun Zhou, JV Rajendran, Yiran Chen, and Hai Li<br><i>arXiv:2610.27452 (preprint), 2026</i></p>
+        </article>
+        <article class="card" id="edatracer">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2608.04032">EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis</a></h3>
+          <p>EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.</p>
+          <p class="meta">Phat Tieu, Sayanti Jana, Matthew DeLorenzo, <strong>Jiawen Wu</strong>, Narendran Srinivasan, Srinivas Shakkottai, Jiang Hu, and Jeyavijayan Rajendran<br><i>arXiv:2608.04032 (preprint), 2026</i></p>
+          <div class="resources"><a href="edatracer.html" aria-label="Project details for EDATracer">Project details</a> <a href="edatracer.bib" aria-label="Download BibTeX for EDATracer" download>BibTeX</a></div>
+        </article>
+        <article class="card" id="xmss">
+          <h3>Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs</h3>
+          <p>We explored how low-cost FPGAs can accelerate the XMSS digital signature scheme.</p>
+          <p class="meta">Joshua Ennis, <strong>Jiawen Wu</strong>, and Jeyavijayan Rajendran<br><i>Government Microcircuit Applications &amp; Critical Technology Conference (GOMACTECH), 2026</i></p>
+        </article>
+        <article class="card" id="chipzk">
+          <h3>ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs</h3>
+          <p>I presented a way to use zero-knowledge proofs to establish trust between chiplets without disclosing private information.</p>
+          <p class="meta"><strong>Jiawen Wu</strong> and Jeyavijayan Rajendran<br><i>SRC TECHCON (talk and poster), 2025</i></p>
+        </article>
+        <article class="card" id="zkp-performance">
+          <h3><a class="paper-link" href="assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf">Performance Analysis of Zero-Knowledge Proofs</a></h3>
+          <p>We profiled each stage of zero-knowledge proof systems on CPUs. Proof generation used the most memory bandwidth and benefited most from parallel execution.</p>
+          <p class="meta">Saichand Samudrala, <strong>Jiawen Wu</strong>, Chen Chen, Haoxuan Shan, Jonathan Ku, Yiran Chen, and Jeyavijayan Rajendran<br><i>IEEE International Symposium on Workload Characterization (IISWC), 2024</i></p>
+          <div class="resources"><a href="https://github.com/Saichand-Samudrala/Performance-Analysis-of-Zero-Knowledge-Proofs">Source code</a></div>
+        </article>
+        <article class="card" id="modsram">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2402.14152">ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM</a></h3>
+          <p>We designed a way to multiply large numbers directly in SRAM, reducing the number of clock cycles by 52% compared with prior designs.</p>
+          <p class="meta">Jonathan Ku, Junyao Zhang, Haoxuan Shan, Saichand Samudrala, <strong>Jiawen Wu</strong>, Qilin Zheng, Ziru Li, Jeyavijayan Rajendran, and Yiran Chen<br><i>Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC), 2024</i></p>
+        </article>
+        <article class="card" id="ntt">
+          <h3><a class="paper-link" href="https://ieeexplore.ieee.org/abstract/document/10137059/">Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array</a></h3>
+          <p>We paired a single SRAM bank with a two-dimensional array of processing elements to compute number theoretic transforms.</p>
+          <p class="meta">Jianan Mu, Huajie Tan, <strong>Jiawen Wu</strong>, Haotian Lu, Chip-Hong Chang, Shuai Chen, Shengwen Liang, Jing Ye, Huawei Li, and Xiaowei Li<br><i>Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE), 2023</i></p>
+        </article>
+        <article class="card" id="pfdct">
+          <h3><a class="paper-link" href="https://www.mdpi.com/2079-9292/12/8/1890">PFDCT: An Enhanced Transport Layer Protocol for Precise Flow Control in Data Centers</a></h3>
+          <p>We developed a transport protocol that adjusts how senders handle timeouts to share data center bandwidth more fairly.</p>
+          <p class="meta">Zhuo Li, Huiyan Wang, Xiangdong Yi, Xinyi Zhang, <strong>Jiawen Wu</strong>, Yubin Zhang, Peng Luo, and Kaihua Liu<br><i>Electronics 12 (8), 2023</i></p>
+        </article>
+      </section>
+      <section id="research">
+        <h2>Research</h2>
+        <a class="card" href="https://seth.engr.tamu.edu/">
+          <h3>Zero-Knowledge Proofs (ZKP) Hardware, Hardware Security &amp; LLM Agents for EDA</h3>
+          <p class="meta">Department of Electrical and Computer Engineering, Texas A&amp;M University</p>
+        </a>
+        <a class="card" href="http://sme.tju.edu.cn/">
+          <h3>Sparse Neural Network Hardware Accelerator Design</h3>
+          <p class="meta">School of Microelectronics, Tianjin University</p>
+        </a>
+        <a class="card" href="http://www.ict.cas.cn/">
+          <h3>Post-Quantum Cryptography NTT Hardware Accelerator Design</h3>
+          <p class="meta">State Key Laboratory of Computer Architecture, Institute of Computing Technology, Chinese Academy of Sciences</p>
+        </a>
+        <a class="card" href="https://www.cs.hku.hk/">
+          <h3>Automatic Management of Devices for Robotic Applications</h3>
+          <p class="meta">Department of Computer Science, The University of Hong Kong</p>
+        </a>
+        <a class="card" href="http://sme.tju.edu.cn/">
+          <h3>Analysis of Data Center Network Congestion Control Solution</h3>
+          <p class="meta">School of Microelectronics, Tianjin University</p>
+        </a>
+      </section>
+      <a class="back-link" href="index.html">Back to Home</a>
     </main>
-    <script src="assets/js/script.js"></script>
+    <footer>
+      <small>&copy; <span id="copyright-year">2026</span> Jiawen Wu &middot; Updated December 2026</small>
+      <a href="#top">Back to top</a>
+    </footer>
   </body>
 </html>

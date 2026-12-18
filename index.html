@@ -1,284 +1,313 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Jiawen Wu | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" media="screen" />
-    <style>
-      img {
-        align-self: center;
-      }
-    </style>
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/logo.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
-<script>
-try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}
-</script>
-<meta name="text-scale" content="scale">
-<meta name="description" content="Jiawen Wu is a Ph.D. student at Texas A&amp;M University researching zero-knowledge proofs (ZKP), hardware accelerators, hardware security, and LLM agents for EDA.">
-<link rel="canonical" href="https://real-jw.github.io/">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Jiawen Wu">
-<meta property="og:title" content="Jiawen Wu | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA">
-<meta property="og:description" content="Jiawen Wu is a Ph.D. student at Texas A&amp;M University researching zero-knowledge proofs (ZKP), hardware accelerators, hardware security, and LLM agents for EDA.">
-<meta property="og:url" content="https://real-jw.github.io/">
-<meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
-<meta property="og:image:alt" content="Jiawen Wu Profile Picture">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Jiawen Wu | ZKP Hardware, Hardware Security &amp; LLM Agents for EDA">
-<meta name="twitter:description" content="Jiawen Wu is a Ph.D. student at Texas A&amp;M University researching zero-knowledge proofs (ZKP), hardware accelerators, hardware security, and LLM agents for EDA.">
-<meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <script>
+      try {
+        const saved = localStorage.getItem('color-scheme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.style.colorScheme = saved;
+      } catch {}
+    </script>
+    <title>Jiawen Wu | LLM Agents &amp; Zero-Knowledge Proof Hardware</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css?v=ed06c5fb9927">
+    <script defer src="assets/js/script.js?v=40ba37afd9f3"></script>
+    <meta name="text-scale" content="scale">
+    <meta name="description" content="Jiawen Wu is a Computer Engineering Ph.D. student at Texas A&amp;M researching LLM agents for chip design and hardware acceleration for zero-knowledge proofs (ZKPs).">
+    <link rel="alternate" type="application/json" href="profile.json" title="Jiawen Wu - profile and publications">
+    <link rel="alternate" type="text/markdown" href="llms.txt" title="Jiawen Wu summary for AI agents">
+    <link rel="canonical" href="https://real-jw.github.io/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Jiawen Wu">
+    <meta property="og:title" content="Jiawen Wu | LLM Agents &amp; Zero-Knowledge Proof Hardware">
+    <meta property="og:description" content="Jiawen Wu is a Computer Engineering Ph.D. student at Texas A&amp;M researching LLM agents for chip design and hardware acceleration for zero-knowledge proofs (ZKPs).">
+    <meta property="og:url" content="https://real-jw.github.io/">
+    <meta property="og:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
+    <meta property="og:image:alt" content="Jiawen Wu Profile Picture">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Jiawen Wu | LLM Agents &amp; Zero-Knowledge Proof Hardware">
+    <meta name="twitter:description" content="Jiawen Wu is a Computer Engineering Ph.D. student at Texas A&amp;M researching LLM agents for chip design and hardware acceleration for zero-knowledge proofs (ZKPs).">
+    <meta name="twitter:image" content="https://real-jw.github.io/assets/images/ProfilePic.png">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
+    <script type="application/ld+json">
     {
-      "@type": "WebSite",
-      "@id": "https://real-jw.github.io/#website",
-      "url": "https://real-jw.github.io/",
-      "name": "Jiawen Wu",
-      "author": {
-        "@id": "https://real-jw.github.io/#person"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://real-jw.github.io/#person",
-      "name": "Jiawen Wu",
-      "url": "https://real-jw.github.io/",
-      "jobTitle": "Ph.D. Student",
-      "description": "Jiawen Wu is a Ph.D. student at Texas A\u0026M University researching zero-knowledge proofs (ZKP), hardware accelerators, hardware security, and LLM agents for EDA.",
-      "image": "https://real-jw.github.io/assets/images/ProfilePic.png",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "Texas A\u0026M University"
-      },
-      "knowsAbout": [
-        "hardware security",
-        "computer architecture",
-        "zero-knowledge proofs (ZKP)",
-        "hardware accelerators",
-        "LLM agents for electronic design automation (EDA)"
-      ],
-      "sameAs": [
-        "https://www.linkedin.com/in/jiawen-wu-6385a828a/",
-        "https://scholar.google.com/citations?user=5mEkf_cAAAAJ\u0026hl=en",
-        "https://github.com/Real-JW"
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://real-jw.github.io/#website",
+          "url": "https://real-jw.github.io/",
+          "name": "Jiawen Wu",
+          "author": {
+            "@id": "https://real-jw.github.io/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://real-jw.github.io/#person",
+          "name": "Jiawen Wu",
+          "url": "https://real-jw.github.io/",
+          "jobTitle": "Ph.D. Student",
+          "email": "realjw@tamu.edu",
+          "description": "Jiawen Wu is a Computer Engineering Ph.D. student at Texas A\u0026M researching LLM agents for chip design and hardware acceleration for zero-knowledge proofs (ZKPs). Seeking internships and full-time roles. Expected graduation May 2028.",
+          "image": "https://real-jw.github.io/assets/images/ProfilePic.png",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Texas A\u0026M University"
+          },
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Tianjin University"
+            }
+          ],
+          "knowsAbout": [
+            "LLM agents for electronic design automation (EDA)",
+            "zero-knowledge proofs (ZKP)",
+            "hardware accelerators",
+            "hardware security",
+            "computer architecture",
+            "C++",
+            "Python",
+            "Verilog",
+            "Go",
+            "Rust",
+            "AMD Xilinx Vivado",
+            "Vitis HLS",
+            "Synopsys DC",
+            "Synopsys VCS",
+            "Synopsys LC",
+            "CUDA",
+            "Intel VTune Profiler",
+            "perf",
+            "gem5",
+            "Docker",
+            "LLM agents",
+            "Knowledge retrieval",
+            "ML inference optimization"
+          ],
+          "award": [
+            "DAC Young Fellow, Design Automation Conference (2025)"
+          ],
+          "hasOccupation": [
+            {
+              "@type": "Occupation",
+              "name": "System Engineering Intern",
+              "description": "I built a large language model (LLM) agent for knowledge retrieval. I also trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA and optimized inference.",
+              "occupationLocation": {
+                "@type": "Place",
+                "name": "Dallas, TX"
+              }
+            },
+            {
+              "@type": "Occupation",
+              "name": "Research Assistant",
+              "description": "I profile how zero-knowledge proofs use CPU time and memory, design hardware accelerators, and study AI agents for chip design.",
+              "occupationLocation": {
+                "@type": "Place",
+                "name": "College Station, TX"
+              }
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/jiawen-wu-6385a828a/",
+            "https://scholar.google.com/citations?user=5mEkf_cAAAAJ\u0026hl=en",
+            "https://github.com/Real-JW"
+          ]
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://real-jw.github.io/#webpage",
+          "url": "https://real-jw.github.io/",
+          "name": "Jiawen Wu | LLM Agents \u0026 Zero-Knowledge Proof Hardware",
+          "description": "Jiawen Wu is a Computer Engineering Ph.D. student at Texas A\u0026M researching LLM agents for chip design and hardware acceleration for zero-knowledge proofs (ZKPs).",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://real-jw.github.io/#website"
+          },
+          "mainEntity": {
+            "@id": "https://real-jw.github.io/#person"
+          }
+        }
       ]
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": "https://real-jw.github.io/#webpage",
-      "url": "https://real-jw.github.io/",
-      "name": "Jiawen Wu | ZKP Hardware, Hardware Security \u0026 LLM Agents for EDA",
-      "description": "Jiawen Wu is a Ph.D. student at Texas A\u0026M University researching zero-knowledge proofs (ZKP), hardware accelerators, hardware security, and LLM agents for EDA.",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@id": "https://real-jw.github.io/#website"
-      },
-      "mainEntity": {
-        "@id": "https://real-jw.github.io/#person"
-      }
     }
-  ]
-}
-</script>
-<script type="speculationrules">
-{"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/assets/*"}}]}, "eagerness": "moderate"}]}
-</script>
-
+    </script>
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}
+    </script>
   </head>
-  <body>
-    <div id='nav-container'><div class="nav-container">
-  <nav class="pill-nav" aria-label="Main navigation">
-    <ul>
-      <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
-      <li><a class="nav-link" href="aboutMe.html">About Me</a></li>
-      <li><a class="nav-link" href="research.html">Research</a></li>
-      <li><a class="nav-link" href="blog.html">Blog</a></li>
-      <li><a class="nav-link" href="contact.html">Contact</a></li>
-      <li><button id="theme-toggle" type="button"><span class="visually-hidden">Switch to </span><span class="theme-to-dark">Dark</span><span class="theme-to-light">Light</span><span class="visually-hidden"> theme</span></button></li>
-    </ul>
-  </nav>
-</div>
-</div>
-
-    <main class="main">
-      <div class="mainContainer">
-        <div class="box0">
-          <div id='profile-header-container'><div class="dataContainer2">
-  <div class="dataContainer">
-    <h1 class="header1" id="profile-name">
-      Jiawen Wu
-    </h1>
-    <div class="text2" id="profile-contact">
-      realjw@tamu.edu<br><span class="university-name">Texas A&amp;M University</span><br>WEB 102, College Station, TX, USA
-    </div>
-  </div>
-  <div class="dataContainer3">
-    <a href="aboutMe.html" style="text-decoration: none;">
-      <picture>
-        <source type="image/webp" srcset="assets/images/profile-250.webp 250w, assets/images/profile-500.webp 500w" sizes="250px">
-        <img id="profile-image" src="assets/images/profile-250.png" srcset="assets/images/profile-250.png 250w, assets/images/profile-500.png 500w" sizes="250px" alt="Jiawen Wu Profile Picture" width="250" height="250" fetchpriority="high">
-      </picture>
-    </a>
-  </div>
-</div>
-</div>
-        </div>
-      </div>
-
-      <div class="mainContainer">
-        <div class="dataContainer">
-          <div class="box1">
-            <a href="aboutMe.html" style="text-decoration: none;">
-              <div id='about-summary-container'><h2 class="boxText">
-  About Me
-</h2>
-<div class="box11">
-  <div class="text1" id="about-text">
-    Hi there! Welcome to Jiawen's homepage.<br><br>
-I am a Ph.D. Student in the Department of Electrical and Computer Engineering at <span class="highlight-text">Texas A&amp;M University</span>, advised by Prof. Jeyavijayan (JV) Rajendran. I began my doctoral studies in Fall 2023.<br><br>
-My research interests are focused on <span class="highlight-text">hardware security</span>, <span class="highlight-text">computer architecture</span>, <span class="highlight-text">zero-knowledge proofs (ZKP)</span>, <span class="highlight-text">hardware accelerators</span>, <span class="highlight-text">LLM agents for electronic design automation (EDA)</span>, and their intersections.<br><br>
-I serve as a reviewer for IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), IEEE PES Transactions on Smart Grid.<br>
-  </div>
-</div>
-
-</div>
-            </a>
-          </div>
-
-          <div id='education-container'><div class="box1">
-  <h2 class="boxText">
-    Education
-  </h2>
-  <div id="education-list">
-    <div class="box11"><h3 class="bio">Ph.D. in Computer Engineering, <span class="university-name">Texas A&amp;M University</span></h3><div class="bio1">College Station, TX<br>Aug 2023 – Jun 2028 (Expected)</div></div>
-<div class="box11"><h3 class="bio">B.S. in Electrical Engineering, <span class="university-name">Tianjin University</span></h3><div class="bio1">Tianjin, China<br>Aug 2019 – Jun 2023</div></div>
-  </div>
-</div>
-</div>
-
-          <div id='publications-container'><div class="box1">
-  <h2 class="boxText">
-    Publications
-  </h2>
-  <div id="publications-list">
-    <a href="https://arxiv.org/abs/2608.04032" style="text-decoration: none;"><div class="box11"><h3 class="bio">EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis</h3><div class="bio1">Phat Tieu, Sayanti Jana, Matthew DeLorenzo, <strong>Jiawen Wu</strong>, Narendran Srinivasan, Srinivas Shakkottai, Jiang Hu, Jeyavijayan Rajendran<br><i>arXiv preprint arXiv:2608.04032, 2026</i></div></div></a>
-<div class="box11"><h3 class="bio">Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs</h3><div class="bio1">Joshua Ennis, <strong>Jiawen Wu</strong>, Jeyavijayan Rajendran<br><i>Government Microcircuit Applications &amp; Critical Technology Conference (GOMACTECH), 2026</i></div></div>
-<div class="box11"><h3 class="bio">ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs</h3><div class="bio1"><strong>Jiawen Wu</strong>, Jeyavijayan Rajendran<br><i>SRC TECHCON, 2025</i></div></div>
-<a href="assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf" style="text-decoration: none;"><div class="box11"><h3 class="bio">Performance Analysis of Zero-Knowledge Proofs</h3><div class="bio1">Saichand Samudrala, <strong>Jiawen Wu</strong>, Chen Chen, Haoxuan Shan, Jonathan Ku, Yiran Chen, Jeyavijayan Rajendran<br><i>IEEE International Symposium on Workload Characterization (IISWC), 2024</i></div></div></a>
-<a href="https://arxiv.org/abs/2402.14152" style="text-decoration: none;"><div class="box11"><h3 class="bio">ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM</h3><div class="bio1">Jonathan Ku, Junyao Zhang, Haoxuan Shan, Saichand Samudrala, <strong>Jiawen Wu</strong>, Qilin Zheng, Ziru Li, Jeyavijayan Rajendran, and Yiran Chen<br><i>Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC), 2024</i></div></div></a>
-<a href="https://ieeexplore.ieee.org/abstract/document/10137059/" style="text-decoration: none;"><div class="box11"><h3 class="bio">Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array</h3><div class="bio1">Jianan Mu, Huajie Tan, <strong>Jiawen Wu</strong>, Haotian Lu, Chip-Hong Chang, Shuai Chen, Shengwen Liang, Jing Ye, Huawei Li, Xiaowei Li<br><i>Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE), 2023</i></div></div></a>
-<a href="https://www.mdpi.com/2079-9292/12/8/1890" style="text-decoration: none;"><div class="box11"><h3 class="bio">PFDCT: An Enhanced Transport Layer Protocol for Precise Flow Control in Data Centers</h3><div class="bio1">Zhuo Li, Huiyan Wang, Xiangdong Yi, Xinyi Zhang, <strong>Jiawen Wu</strong>, Yubin Zhang, Peng Luo, Kaihua Liu<br><i>Electronics 12 (8), 2023</i></div></div></a>
-  </div>
-</div>
-</div>
-
-          <div class="box1">
-            <a href="contact.html" style="text-decoration: none;">
-              <h2 class="boxText">
-                Contact
-              </h2>
-            </a>
-            <div id='social-links-container'><div class="dataContainer" id="social-links">
-  <a href="assets/documents/Jiawen_Wu_CV.pdf" style="text-decoration: none;">
-    <div class="box11">
-      <div class="bio">
-        CV
-      </div>
-    </div>
-  </a>
-
-
-  <a href="mailto:realjw@tamu.edu" style="text-decoration: none;">
-    <div class="box11">
-      <div class="bio">
-        Email
-        <svg height="24" aria-hidden="true" viewBox="0 0 20 20" version="1.1" width="32" data-view-component="true"
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-label="Email Icon"
-      >
-        <path
-          d="M20 4H4C2.897 4 2 4.897 2 6v12c0 1.103.897 2 2 2h16c1.103
-            0 2-.897 2-2V6c0-1.103-.897-2-2-2zm0 2v.511l-8
-            5.333-8-5.333V6h16zm-16 12V8.489l8 5.332 8-5.332V18H4z"
-        />
-      </svg>
-      </div>
-    </div>
-  </a>
-
-  <a href="https://www.linkedin.com/in/jiawen-wu-6385a828a/" style="text-decoration: none;">
-    <div class="box11">
-      <div class="bio">
-        LinkedIn
-        <svg height="24" aria-hidden="true" viewBox="0 0 24 24" version="1.1" width="32" data-view-component="true"
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-label="LinkedIn Icon"
-      >
-        <path
-          d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5
-            5h14c2.761 0 5-2.239 5-5V5c0-2.761-2.239-5-5-5zM7.334
-            20H3.667V8.666h3.667V20zM5.5 7.5c-1.035 0-1.875-.84-1.875-1.875S4.465
-            3.75 5.5 3.75s1.875.84 1.875 1.875S6.535 7.5 5.5
-            7.5zM20 20h-3.667v-5.334c0-1.422-.026-3.251-1.982-3.251-1.984
-            0-2.286 1.548-2.286 3.147V20H10.38V8.666h3.52v1.528h.049c.49-.928
-            1.689-1.906 3.478-1.906C19.91 8.288 20
-            11.06 20
-            12.934V20z"
-        />
-      </svg>
-      </div>
-    </div>
-  </a>
-
-  <a href="https://scholar.google.com/citations?user=5mEkf_cAAAAJ&amp;hl=en" style="text-decoration: none;">
-    <div class="box11">
-      <div class="bio">
-        Google Scholar
-      </div>
-    </div>
-  </a>
-
-  <a href="https://github.com/Real-JW" style="text-decoration: none;">
-    <div class="box11">
-      <div class="bio">
-        GitHub
-        <svg height="24" aria-hidden="true" viewBox="0 0 16 16" version="1.1" width="24" data-view-component="true" class="octicon octicon-mark-github v-align-middle">
-          <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html" aria-current="page">Home</a>
+      <a class="nav-link" href="aboutMe.html">About<span> Me</span></a>
+      <a class="nav-link" href="research.html">Research</a>
+      <a class="nav-link" href="blog.html">Blog</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <button id="theme-toggle" type="button" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M21 13A9.1 9.1 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/>
+          <g class="sun">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+          </g>
         </svg>
-      </div>
-    </div>
-  </a>
-</div>
-</div>
-          </div>
-
-          <div class="box1 logo-block">
-            <object id="personal-logo" data="assets/images/jiawen-wu.svg"
-                    type="image/svg+xml" aria-hidden="true" tabindex="-1">
-              JIAWEN WU
-            </object>
-            <button id="logo-toggle" class="logo-toggle" type="button"
-                    aria-label="Switch logo to light version" aria-pressed="false"
-                    title="Switch logo to light version"></button>
-          </div>
+      </button>
+    </nav>
+    <main id="main" tabindex="-1">
+      <header class="profile">
+        <div class="identity">
+          <h1 id="profile-name">Jiawen Wu</h1>
+          <a id="profile-contact" href="mailto:realjw@tamu.edu">realjw@tamu.edu</a>
         </div>
-      </div>
+        <a class="portrait" href="aboutMe.html" aria-label="About Jiawen Wu">
+          <picture>
+            <source type="image/webp" srcset="assets/images/profile-250.webp 250w, assets/images/profile-500.webp 500w" sizes="(max-width: 40em) 23vw, (max-width: 1100px) 22vw, 240px">
+            <img id="profile-image" src="assets/images/profile-250.png" srcset="assets/images/profile-250.png 250w, assets/images/profile-500.png 500w" sizes="(max-width: 40em) 23vw, (max-width: 1100px) 22vw, 240px" alt="Jiawen Wu" width="250" height="250" fetchpriority="high">
+          </picture>
+        </a>
+        <div class="affiliation">
+          <div class="university-name">Texas A&amp;M University</div>
+          <div>WEB 102, College Station, TX, USA</div>
+        </div>
+      </header>
+      <section id="about">
+        <h2><a class="section-link" href="aboutMe.html">About Me</a></h2>
+        <div class="card prose" id="about-text">
+          <p>Hi there! Welcome to Jiawen’s homepage.</p>
+          <p>I am a Ph.D. Student in the Department of Electrical and Computer Engineering at <span class="highlight">Texas A&amp;M University</span>, advised by Prof. Jeyavijayan (JV) Rajendran. I expect to graduate in May 2028.</p>
+          <p>I’m seeking internships and full-time roles in LLM agents and zero-knowledge proof (ZKP) acceleration. You can reach me at <a href="mailto:realjw@tamu.edu">realjw@tamu.edu</a> or see my <a href="assets/documents/Jiawen_Wu_Resume.pdf">résumé</a> and <a href="assets/documents/Jiawen_Wu_CV.pdf">CV</a>.</p>
+          <p>My research focuses on <span class="highlight">LLM agents for electronic design automation (EDA)</span>, <span class="highlight">zero-knowledge proofs (ZKP)</span>, <span class="highlight">hardware accelerators</span>, <span class="highlight">hardware security</span>, and <span class="highlight">computer architecture</span>.</p>
+          <p>In summer 2026, I interned at <span class="highlight">Texas Instruments</span> in Dallas. I built an LLM agent for knowledge retrieval and optimized inference for digital signal processing models.</p>
 
-      <div id='footer-container'><footer>
-  <div class="copyRight">&copy; <span id="copyright-year">2026</span> Jiawen Wu &ensp; (<i>Last Update: <span id="last-update">October 2026</span></i>)</div>
-</footer>
-</div>
+        </div>
+      </section>
+      <section id="featured">
+        <h2><a class="section-link" href="research.html">Featured Work</a></h2>
+        <article class="card">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2608.04032">EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis</a></h3>
+          <p>EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.</p>
+          <p class="meta">Phat Tieu, Sayanti Jana, Matthew DeLorenzo, <strong>Jiawen Wu</strong>, Narendran Srinivasan, Srinivas Shakkottai, Jiang Hu, and Jeyavijayan Rajendran<br><i>arXiv:2608.04032 (preprint), 2026</i></p>
+          <div class="resources"><a href="edatracer.html" aria-label="Project details for EDATracer">Project details</a> <a href="edatracer.bib" aria-label="Download BibTeX for EDATracer" download>BibTeX</a></div>
+        </article>
+        <article class="card">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2610.27530">ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads</a></h3>
+          <p>We designed a processor for zero-knowledge proofs, which let people verify a claim without seeing private data. In simulation, it averaged a 9.5× speedup over UniZK on two Plonky2 benchmarks.</p>
+          <p class="meta">Jonathan Ku, Changchun Zhou, <strong>Jiawen Wu</strong>, Sangouk Jeon, Cong Guo, Yuzhe Fu, Bowen Duan, Dongsuk Jeon, JV Rajendran, Yiran Chen, and Hai Li<br><i>arXiv:2610.27530 (preprint), 2026</i></p>
+          <div class="resources"><a href="zkpu.html" aria-label="Project details for ZKPU">Project details</a> <a href="zkpu.bib" aria-label="Download BibTeX for ZKPU" download>BibTeX</a></div>
+        </article>
+        <article class="card">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2402.14152">ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM</a></h3>
+          <p>We designed a way to multiply large numbers directly in SRAM, reducing the number of clock cycles by 52% compared with prior designs.</p>
+          <p class="meta">Jonathan Ku, Junyao Zhang, Haoxuan Shan, Saichand Samudrala, <strong>Jiawen Wu</strong>, Qilin Zheng, Ziru Li, Jeyavijayan Rajendran, and Yiran Chen<br><i>Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC), 2024</i></p>
+        </article>
+      </section>
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="card"><h3>System Engineering Intern, Texas Instruments</h3><p>I built a large language model (LLM) agent for knowledge retrieval. I also trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA and optimized inference.</p><p class="meta">Dallas, TX · Jun 2026 – Aug 2026</p></div>
+        <div class="card"><h3>Research Assistant, Secure and Trustworthy Hardware (SETH) Lab, Texas A&amp;M University</h3><p>I profile how zero-knowledge proofs use CPU time and memory, design hardware accelerators, and study AI agents for chip design.</p><p class="meta">College Station, TX · Aug 2023 – Present</p></div>
+      </section>
+      <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skill-list">
+          <div class="card"><h3>Languages</h3><p>C++, Python, Verilog, Go, Rust</p></div>
+          <div class="card"><h3>Hardware design</h3><p>AMD Xilinx Vivado, Vitis HLS, Synopsys DC, Synopsys VCS, Synopsys LC</p></div>
+          <div class="card"><h3>Performance &amp; systems</h3><p>CUDA, Intel VTune Profiler, perf, gem5, Docker</p></div>
+          <div class="card"><h3>AI &amp; LLM systems</h3><p>LLM agents, Knowledge retrieval, ML inference optimization</p></div>
+        </div>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <div class="card"><h3>Ph.D. in Computer Engineering, <span class="university-name">Texas A&amp;M University</span></h3><p class="meta">College Station, TX · Aug 2023 – May 2028 (Expected)</p></div>
+        <div class="card"><h3>B.S. in Electrical and Computer Engineering, <span class="university-name">Tianjin University</span></h3><p class="meta">Tianjin, China · Aug 2019 – Jun 2023</p></div>
+      </section>
+      <section id="publications">
+        <h2>Publications</h2>
+        <article class="card" id="zkpu">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2610.27530">ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads</a></h3>
+          <p class="meta">Jonathan Ku, Changchun Zhou, <strong>Jiawen Wu</strong>, Sangouk Jeon, Cong Guo, Yuzhe Fu, Bowen Duan, Dongsuk Jeon, JV Rajendran, Yiran Chen, and Hai Li<br><i>arXiv:2610.27530 (preprint), 2026</i></p>
+          <div class="resources"><a href="zkpu.html" aria-label="Project details for ZKPU">Project details</a> <a href="zkpu.bib" aria-label="Download BibTeX for ZKPU" download>BibTeX</a></div>
+        </article>
+        <article class="card" id="sre">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2610.27452">SRE: Accelerating Zero-Knowledge Proofs via Scalar Redundancy Elimination in Multi-Scalar Multiplication</a></h3>
+          <p class="meta">Jonathan Ku, Guanglei Zhou, <strong>Jiawen Wu</strong>, Junyao Zhang, Haoxuan Shan, Changchun Zhou, JV Rajendran, Yiran Chen, and Hai Li<br><i>arXiv:2610.27452 (preprint), 2026</i></p>
+        </article>
+        <article class="card" id="edatracer">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2608.04032">EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis</a></h3>
+          <p class="meta">Phat Tieu, Sayanti Jana, Matthew DeLorenzo, <strong>Jiawen Wu</strong>, Narendran Srinivasan, Srinivas Shakkottai, Jiang Hu, and Jeyavijayan Rajendran<br><i>arXiv:2608.04032 (preprint), 2026</i></p>
+          <div class="resources"><a href="edatracer.html" aria-label="Project details for EDATracer">Project details</a> <a href="edatracer.bib" aria-label="Download BibTeX for EDATracer" download>BibTeX</a></div>
+        </article>
+        <article class="card" id="xmss">
+          <h3>Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs</h3>
+          <p class="meta">Joshua Ennis, <strong>Jiawen Wu</strong>, and Jeyavijayan Rajendran<br><i>Government Microcircuit Applications &amp; Critical Technology Conference (GOMACTECH), 2026</i></p>
+        </article>
+        <article class="card" id="chipzk">
+          <h3>ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs</h3>
+          <p class="meta"><strong>Jiawen Wu</strong> and Jeyavijayan Rajendran<br><i>SRC TECHCON (talk and poster), 2025</i></p>
+        </article>
+        <article class="card" id="zkp-performance">
+          <h3><a class="paper-link" href="assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf">Performance Analysis of Zero-Knowledge Proofs</a></h3>
+          <p class="meta">Saichand Samudrala, <strong>Jiawen Wu</strong>, Chen Chen, Haoxuan Shan, Jonathan Ku, Yiran Chen, and Jeyavijayan Rajendran<br><i>IEEE International Symposium on Workload Characterization (IISWC), 2024</i></p>
+          <div class="resources"><a href="https://github.com/Saichand-Samudrala/Performance-Analysis-of-Zero-Knowledge-Proofs">Source code</a></div>
+        </article>
+        <article class="card" id="modsram">
+          <h3><a class="paper-link" href="https://arxiv.org/abs/2402.14152">ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM</a></h3>
+          <p class="meta">Jonathan Ku, Junyao Zhang, Haoxuan Shan, Saichand Samudrala, <strong>Jiawen Wu</strong>, Qilin Zheng, Ziru Li, Jeyavijayan Rajendran, and Yiran Chen<br><i>Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC), 2024</i></p>
+        </article>
+        <article class="card" id="ntt">
+          <h3><a class="paper-link" href="https://ieeexplore.ieee.org/abstract/document/10137059/">Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array</a></h3>
+          <p class="meta">Jianan Mu, Huajie Tan, <strong>Jiawen Wu</strong>, Haotian Lu, Chip-Hong Chang, Shuai Chen, Shengwen Liang, Jing Ye, Huawei Li, and Xiaowei Li<br><i>Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE), 2023</i></p>
+        </article>
+        <article class="card" id="pfdct">
+          <h3><a class="paper-link" href="https://www.mdpi.com/2079-9292/12/8/1890">PFDCT: An Enhanced Transport Layer Protocol for Precise Flow Control in Data Centers</a></h3>
+          <p class="meta">Zhuo Li, Huiyan Wang, Xiangdong Yi, Xinyi Zhang, <strong>Jiawen Wu</strong>, Yubin Zhang, Peng Luo, and Kaihua Liu<br><i>Electronics 12 (8), 2023</i></p>
+        </article>
+      </section>
+      <section id="contact">
+        <h2><a class="section-link" href="contact.html">Contact</a></h2>
+        <div id="social-links">
+          <div class="email-row">
+            <a class="card email-link" href="mailto:realjw@tamu.edu">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="3"/>
+                <path d="m3 6 9 7 9-7"/>
+              </svg>
+              <span class="email-address">realjw@tamu.edu</span>
+            </a>
+            <button id="copy-email" type="button" aria-label="Copy email address" hidden>
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8" y="8" width="13" height="13" rx="2"/>
+                <path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/>
+              </svg>
+              <span aria-live="polite">Copy</span>
+            </button>
+          </div>
+          <a class="card" href="assets/documents/Jiawen_Wu_Resume.pdf">Résumé</a>
+          <a class="card" href="assets/documents/Jiawen_Wu_CV.pdf">CV</a>
+          <a class="card" href="https://www.linkedin.com/in/jiawen-wu-6385a828a/">LinkedIn</a>
+          <a class="card" href="https://github.com/Real-JW">GitHub</a>
+          <a class="card" href="https://scholar.google.com/citations?user=5mEkf_cAAAAJ&amp;hl=en">Google Scholar</a>
+        </div>
+      </section>
+      <div class="logo-block">
+        <object id="personal-logo" data-src="assets/images/jiawen-wu.svg"
+                type="image/svg+xml" aria-hidden="true" tabindex="-1"></object>
+        <noscript><img src="assets/images/jiawen-wu.svg" loading="lazy" width="600" height="600" alt="Jiawen Wu"></noscript>
+        <button id="logo-toggle" type="button" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path fill="currentColor" d="M12 3a9 9 0 0 1 0 18Z"/>
+          </svg>
+        </button>
+      </div>
+      <script defer src="assets/js/logo.js?v=4e283886cf67"></script>
     </main>
-    <script src="assets/js/script.js"></script>
-    <script src="assets/js/logo.js"></script>
+    <footer>
+      <small>&copy; <span id="copyright-year">2026</span> Jiawen Wu &middot; Updated December 2026</small>
+      <a href="#top">Back to top</a>
+    </footer>
   </body>
 </html>

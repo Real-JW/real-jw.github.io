@@ -1,72 +1,84 @@
-// Content and navigation are generated at build time; JavaScript adds interactions.
-//
-// Color scheme: the page follows the OS preference by default. The nav toggle
-// pins the opposite scheme by setting <meta name="color-scheme"> to "light" or
-// "dark" (CSS maps the meta onto the color-scheme property). Toggling back to
-// the OS scheme clears the override. An inline script in <head> applies the
-// stored value before first paint.
+// The inline script in the page head applies the saved scheme before first paint.
 (() => {
-  const KEY = 'color-scheme';
-  const meta = document.querySelector('meta[name="color-scheme"]');
+  const key = 'color-scheme';
   const systemDark = matchMedia('(prefers-color-scheme: dark)');
-
-  function readStored() {
-    try {
-      return localStorage.getItem(KEY);
-    } catch {
-      return null;
-    }
-  }
-
-  function writeStored(value) {
-    try {
-      if (value) localStorage.setItem(KEY, value);
-      else localStorage.removeItem(KEY);
-    } catch {
-      // The toggle still works for this page view when storage is unavailable.
-    }
-  }
-
-  function apply(value) {
-    if (meta) meta.content = value === 'light' || value === 'dark' ? value : 'light dark';
-  }
+  const root = document.documentElement;
+  const theme = document.getElementById('theme-toggle');
 
   function systemScheme() {
     return systemDark.matches ? 'dark' : 'light';
   }
 
-  function renderedScheme() {
-    const value = meta?.content;
-    return value === 'light' || value === 'dark' ? value : systemScheme();
+  function updateTheme() {
+    const dark = (root.style.colorScheme || systemScheme()) === 'dark';
+    theme.dataset.dark = String(dark);
+    theme.title = `Switch to ${dark ? 'light' : 'dark'} theme`;
+    theme.setAttribute('aria-label', theme.title);
   }
 
-  // One-time migration from the old always-light default with a "dark-mode" flag.
+  function syncTheme() {
+    try {
+      const saved = localStorage.getItem(key);
+      root.style.colorScheme = saved === 'light' || saved === 'dark' ? saved : '';
+    } catch {
+      // Keep the in-memory choice if storage is unavailable.
+    }
+    updateTheme();
+  }
+
+  // Migrate the original dark-mode flag once.
   try {
-    if (localStorage.getItem('dark-mode') === 'enabled' && !readStored() && !systemDark.matches) {
-      writeStored('dark');
-      apply('dark');
+    if (localStorage.getItem('dark-mode') === 'enabled' && !localStorage.getItem(key) && !systemDark.matches) {
+      localStorage.setItem(key, 'dark');
+      root.style.colorScheme = 'dark';
     }
     localStorage.removeItem('dark-mode');
-  } catch {
-    // Storage unavailable: nothing to migrate.
-  }
+  } catch {}
 
-  function toggle() {
-    const target = renderedScheme() === 'dark' ? 'light' : 'dark';
-    // Matching the OS means the user is undoing their override: clear it rather
-    // than pinning a value that would ignore future OS changes.
-    const override = target === systemScheme() ? null : target;
-    writeStored(override);
-    apply(override);
-  }
-
-  // Keep other open tabs in sync.
-  window.addEventListener('storage', (event) => {
-    if (event.key === KEY || event.key === null) apply(readStored());
+  theme.addEventListener('click', () => {
+    const target = theme.dataset.dark === 'true' ? 'light' : 'dark';
+    const override = target === systemScheme() ? '' : target;
+    root.style.colorScheme = override;
+    updateTheme();
+    try {
+      if (override) localStorage.setItem(key, override);
+      else localStorage.removeItem(key);
+    } catch {}
   });
-
-  document.getElementById('theme-toggle')?.addEventListener('click', toggle);
+  systemDark.addEventListener('change', updateTheme);
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) syncTheme();
+  });
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) syncTheme();
+  });
+  updateTheme();
+  theme.hidden = false;
 
   const year = document.getElementById('copyright-year');
-  if (year) year.textContent = new Date().getFullYear();
+  year.textContent = new Date().getFullYear();
+
+  const copy = document.getElementById('copy-email');
+  if (!copy || !navigator.clipboard?.writeText) return;
+
+  const label = copy.querySelector('[aria-live]');
+  const address = document.querySelector('.email-address');
+  let reset;
+  copy.hidden = false;
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(address.textContent);
+      label.textContent = 'Copied!';
+    } catch {
+      // Leave the address selected for a manual copy when permission was denied.
+      const range = document.createRange();
+      range.selectNodeContents(address);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      label.textContent = 'Selected';
+    }
+    clearTimeout(reset);
+    reset = setTimeout(() => { label.textContent = 'Copy'; }, 2000);
+  });
 })();

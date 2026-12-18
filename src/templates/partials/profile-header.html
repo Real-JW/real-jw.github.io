@@ -1,0 +1,16 @@
+<header class="profile">
+  <div class="identity">
+    <h1 id="profile-name">{{name}}</h1>
+    <a id="profile-contact" href="{{social-email}}">{{email}}</a>
+  </div>
+  <a class="portrait" href="aboutMe.html" aria-label="About {{name}}">
+    <picture>
+      <source type="image/webp" srcset="assets/images/profile-250.webp 250w, assets/images/profile-500.webp 500w" sizes="(max-width: 40em) 23vw, (max-width: 1100px) 22vw, 240px">
+      <img id="profile-image" src="assets/images/profile-250.png" srcset="assets/images/profile-250.png 250w, assets/images/profile-500.png 500w" sizes="(max-width: 40em) 23vw, (max-width: 1100px) 22vw, 240px" alt="{{name}}" width="250" height="250" fetchpriority="high">
+    </picture>
+  </a>
+  <div class="affiliation">
+    <div class="university-name">{{university}}</div>
+    <div>{{location}}</div>
+  </div>
+</header>

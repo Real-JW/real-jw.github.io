@@ -1,0 +1,361 @@
+{
+  "updated": "2026-12-18",
+  "website": "https://real-jw.github.io/",
+  "name": "Jiawen Wu",
+  "title": "Ph.D. Student",
+  "university": "Texas A&M University",
+  "department": "Department of Electrical and Computer Engineering",
+  "advisor": "Prof. Jeyavijayan (JV) Rajendran",
+  "field": "Computer Engineering",
+  "email": "realjw@tamu.edu",
+  "cv": "https://real-jw.github.io/assets/documents/Jiawen_Wu_CV.pdf",
+  "availability": "Seeking internships and full-time roles",
+  "expectedGraduation": "May 2028",
+  "targetAreas": [
+    "LLM agents",
+    "zero-knowledge proof (ZKP) acceleration"
+  ],
+  "resume": "https://real-jw.github.io/assets/documents/Jiawen_Wu_Resume.pdf",
+  "profiles": {
+    "LinkedIn": "https://www.linkedin.com/in/jiawen-wu-6385a828a/",
+    "Google Scholar": "https://scholar.google.com/citations?user=5mEkf_cAAAAJ&hl=en",
+    "GitHub": "https://github.com/Real-JW"
+  },
+  "researchInterests": [
+    "LLM agents for electronic design automation (EDA)",
+    "zero-knowledge proofs (ZKP)",
+    "hardware accelerators",
+    "hardware security",
+    "computer architecture"
+  ],
+  "skills": {
+    "Languages": [
+      "C++",
+      "Python",
+      "Verilog",
+      "Go",
+      "Rust"
+    ],
+    "Hardware design": [
+      "AMD Xilinx Vivado",
+      "Vitis HLS",
+      "Synopsys DC",
+      "Synopsys VCS",
+      "Synopsys LC"
+    ],
+    "Performance & systems": [
+      "CUDA",
+      "Intel VTune Profiler",
+      "perf",
+      "gem5",
+      "Docker"
+    ],
+    "AI & LLM systems": [
+      "LLM agents",
+      "Knowledge retrieval",
+      "ML inference optimization"
+    ]
+  },
+  "honors": [
+    "DAC Young Fellow, Design Automation Conference (2025)"
+  ],
+  "teaching": [
+    {
+      "role": "Teaching Assistant",
+      "course": "Security of Embedded Systems (ECEN 426 / ECEN 759)",
+      "institution": "Texas A&M University",
+      "period": "Fall 2024, Fall 2025",
+      "detail": "Assisted with a course for 50 in-person and 55 online students and mentored FPGA security and hardware Trojan lab projects."
+    }
+  ],
+  "service": [
+    "Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
+    "Reviewer, IEEE Transactions on Smart Grid (TSG)"
+  ],
+  "education": [
+    {
+      "degree": "Ph.D. in Computer Engineering",
+      "institution": "Texas A&M University",
+      "location": "College Station, TX",
+      "period": "Aug 2023 – May 2028 (Expected)",
+      "current": true
+    },
+    {
+      "degree": "B.S. in Electrical and Computer Engineering",
+      "institution": "Tianjin University",
+      "location": "Tianjin, China",
+      "period": "Aug 2019 – Jun 2023"
+    }
+  ],
+  "experience": [
+    {
+      "title": "System Engineering Intern",
+      "organization": "Texas Instruments",
+      "location": "Dallas, TX",
+      "period": "Jun 2026 – Aug 2026",
+      "detail": "I built a large language model (LLM) agent for knowledge retrieval. I also trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA and optimized inference."
+    },
+    {
+      "title": "Research Assistant",
+      "organization": "Secure and Trustworthy Hardware (SETH) Lab, Texas A&M University",
+      "location": "College Station, TX",
+      "period": "Aug 2023 – Present",
+      "detail": "I profile how zero-knowledge proofs use CPU time and memory, design hardware accelerators, and study AI agents for chip design."
+    }
+  ],
+  "publications": [
+    {
+      "title": "ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads",
+      "authors": [
+        "Jonathan Ku",
+        "Changchun Zhou",
+        "Jiawen Wu",
+        "Sangouk Jeon",
+        "Cong Guo",
+        "Yuzhe Fu",
+        "Bowen Duan",
+        "Dongsuk Jeon",
+        "JV Rajendran",
+        "Yiran Chen",
+        "Hai Li"
+      ],
+      "venue": "arXiv:2610.27530",
+      "url": "https://arxiv.org/abs/2610.27530",
+      "type": "preprint",
+      "id": "zkpu",
+      "year": "2026",
+      "summary": "We designed a processor for zero-knowledge proofs, which let people verify a claim without seeing private data. In simulation, it averaged a 9.5× speedup over UniZK on two Plonky2 benchmarks.",
+      "shortTitle": "ZKPU",
+      "overview": "https://real-jw.github.io/zkpu.html",
+      "bibtex": "https://real-jw.github.io/zkpu.bib",
+      "method": "We used a cycle-accurate simulator and synthesized key Verilog components for a 16 nm process at 300 MHz. We adjusted the comparison to account for differences in chip area and fabrication technology.",
+      "results": {
+        "title": "Speedup by operation",
+        "measure": "Average ZKPU speedup over",
+        "description": "A number theoretic transform (NTT) and multi-scalar multiplication (MSM) are two costly steps in curve-based proofs. A value of 2× means the step took half as long.",
+        "source": "https://arxiv.org/html/2610.27530v1",
+        "sourceLabel": "Section 5, figures 9 and 11",
+        "unit": "×",
+        "labels": [
+          "NTT · 256 bits",
+          "NTT · 768 bits",
+          "MSM · 256 bits",
+          "MSM · 768 bits"
+        ],
+        "series": [
+          {
+            "name": "LegoZK",
+            "values": [
+              2.0,
+              5.6,
+              3.9,
+              1.3
+            ],
+            "note": "Against LegoZK, a wider input increases the NTT speedup, while the MSM speedup falls from 3.9× to 1.3×."
+          },
+          {
+            "name": "PipeZK",
+            "values": [
+              36.0,
+              144.0,
+              13.6,
+              5.2
+            ],
+            "note": "The 144× result applies to 768-bit NTTs compared with PipeZK. It measures one step in proof generation."
+          }
+        ]
+      }
+    },
+    {
+      "title": "SRE: Accelerating Zero-Knowledge Proofs via Scalar Redundancy Elimination in Multi-Scalar Multiplication",
+      "authors": [
+        "Jonathan Ku",
+        "Guanglei Zhou",
+        "Jiawen Wu",
+        "Junyao Zhang",
+        "Haoxuan Shan",
+        "Changchun Zhou",
+        "JV Rajendran",
+        "Yiran Chen",
+        "Hai Li"
+      ],
+      "venue": "arXiv:2610.27452",
+      "url": "https://arxiv.org/abs/2610.27452",
+      "type": "preprint",
+      "id": "sre",
+      "year": "2026",
+      "summary": "We found a way to skip repeated calculations during proof generation. This cut runtime by 10–20% in the proof systems we tested."
+    },
+    {
+      "title": "EDATracer: An Agentic Framework for Large-Scale EDA Artifact Analysis",
+      "authors": [
+        "Phat Tieu",
+        "Sayanti Jana",
+        "Matthew DeLorenzo",
+        "Jiawen Wu",
+        "Narendran Srinivasan",
+        "Srinivas Shakkottai",
+        "Jiang Hu",
+        "Jeyavijayan Rajendran"
+      ],
+      "venue": "arXiv:2608.04032",
+      "url": "https://arxiv.org/abs/2608.04032",
+      "type": "preprint",
+      "id": "edatracer",
+      "year": "2026",
+      "summary": "EDATracer helps LLM agents trace chip design issues across code, logs, and reports. On our 90-question benchmark, its first-try pass rate averaged 7.2 percentage points higher than Claude Code’s.",
+      "shortTitle": "EDATracer",
+      "overview": "https://real-jw.github.io/edatracer.html",
+      "bibtex": "https://real-jw.github.io/edatracer.bib",
+      "method": "We assembled 2,787 open-source chip designs and wrote 90 questions, split equally between factual, statistical, and reasoning tasks. Human reviewers scored answers against a reference. An answer passed with a score of at least 8 out of 10.",
+      "results": {
+        "title": "First-try pass rate",
+        "measure": "Overall pass@1 on 90 questions with Claude",
+        "description": "For each Claude model, we compared the percentage of questions each tool answered successfully on its first attempt.",
+        "source": "https://arxiv.org/html/2608.04032v1",
+        "sourceLabel": "Table 1 and evaluation metrics",
+        "unit": "%",
+        "labels": [
+          "EDATracer",
+          "Claude Code",
+          "Cursor"
+        ],
+        "series": [
+          {
+            "name": "Opus 4.7",
+            "values": [
+              94.4,
+              81.7,
+              75.8
+            ],
+            "note": "With Opus, EDATracer achieved its highest pass rate and led Claude Code by 12.7 percentage points."
+          },
+          {
+            "name": "Sonnet 4.6",
+            "values": [
+              89.3,
+              88.4,
+              85.8
+            ],
+            "note": "With Sonnet, the gap between EDATracer and Claude Code narrowed to 0.9 percentage points."
+          },
+          {
+            "name": "Haiku 4.5",
+            "values": [
+              80.0,
+              72.0,
+              75.6
+            ],
+            "note": "With Haiku, Cursor ranked second. EDATracer led Cursor by 4.4 percentage points."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs",
+      "authors": [
+        "Joshua Ennis",
+        "Jiawen Wu",
+        "Jeyavijayan Rajendran"
+      ],
+      "venue": "Government Microcircuit Applications & Critical Technology Conference (GOMACTECH)",
+      "url": "https://real-jw.github.io/research.html#xmss",
+      "type": "conference",
+      "id": "xmss",
+      "year": "2026",
+      "summary": "We explored how low-cost FPGAs can accelerate the XMSS digital signature scheme."
+    },
+    {
+      "title": "ChipZK: A Trusted Computing Infrastructure for Chiplets Using Zero-Knowledge Proofs",
+      "authors": [
+        "Jiawen Wu",
+        "Jeyavijayan Rajendran"
+      ],
+      "venue": "SRC TECHCON",
+      "url": "https://real-jw.github.io/research.html#chipzk",
+      "type": "presentation",
+      "id": "chipzk",
+      "year": "2025",
+      "summary": "I presented a way to use zero-knowledge proofs to establish trust between chiplets without disclosing private information."
+    },
+    {
+      "title": "Performance Analysis of Zero-Knowledge Proofs",
+      "authors": [
+        "Saichand Samudrala",
+        "Jiawen Wu",
+        "Chen Chen",
+        "Haoxuan Shan",
+        "Jonathan Ku",
+        "Yiran Chen",
+        "Jeyavijayan Rajendran"
+      ],
+      "venue": "IEEE International Symposium on Workload Characterization (IISWC)",
+      "url": "https://real-jw.github.io/assets/documents/Performance_Analysis_of_Zero-Knowledge_Proofs.pdf",
+      "type": "conference",
+      "id": "zkp-performance",
+      "year": "2024",
+      "summary": "We profiled each stage of zero-knowledge proof systems on CPUs. Proof generation used the most memory bandwidth and benefited most from parallel execution.",
+      "code": "https://github.com/Saichand-Samudrala/Performance-Analysis-of-Zero-Knowledge-Proofs"
+    },
+    {
+      "title": "ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM",
+      "authors": [
+        "Jonathan Ku",
+        "Junyao Zhang",
+        "Haoxuan Shan",
+        "Saichand Samudrala",
+        "Jiawen Wu",
+        "Qilin Zheng",
+        "Ziru Li",
+        "Jeyavijayan Rajendran",
+        "Yiran Chen"
+      ],
+      "venue": "Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC)",
+      "url": "https://arxiv.org/abs/2402.14152",
+      "type": "conference",
+      "id": "modsram",
+      "year": "2024",
+      "summary": "We designed a way to multiply large numbers directly in SRAM, reducing the number of clock cycles by 52% compared with prior designs."
+    },
+    {
+      "title": "Energy-efficient NTT Design with One-bank SRAM and 2-D PE Array",
+      "authors": [
+        "Jianan Mu",
+        "Huajie Tan",
+        "Jiawen Wu",
+        "Haotian Lu",
+        "Chip-Hong Chang",
+        "Shuai Chen",
+        "Shengwen Liang",
+        "Jing Ye",
+        "Huawei Li",
+        "Xiaowei Li"
+      ],
+      "venue": "Design, Automation & Test in Europe Conference & Exhibition (DATE)",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10137059/",
+      "type": "conference",
+      "id": "ntt",
+      "year": "2023",
+      "summary": "We paired a single SRAM bank with a two-dimensional array of processing elements to compute number theoretic transforms."
+    },
+    {
+      "title": "PFDCT: An Enhanced Transport Layer Protocol for Precise Flow Control in Data Centers",
+      "authors": [
+        "Zhuo Li",
+        "Huiyan Wang",
+        "Xiangdong Yi",
+        "Xinyi Zhang",
+        "Jiawen Wu",
+        "Yubin Zhang",
+        "Peng Luo",
+        "Kaihua Liu"
+      ],
+      "venue": "Electronics 12 (8)",
+      "url": "https://www.mdpi.com/2079-9292/12/8/1890",
+      "type": "journal",
+      "id": "pfdct",
+      "year": "2023",
+      "summary": "We developed a transport protocol that adjusts how senders handle timeouts to share data center bandwidth more fairly."
+    }
+  ]
+}

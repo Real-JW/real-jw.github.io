@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{name}} | Engineering Résumé</title>
+<style>
+{{print-style}}
+  .target { margin-top: 6pt; text-align: center; }
+  section p, p + p { margin-top: 2pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>{{name}}</h1>
+  <address>College Station, TX &nbsp; | &nbsp; <a href="mailto:{{email}}">{{email}}</a> &nbsp; | &nbsp; <a href="{{website}}">real-jw.github.io</a> &nbsp; | &nbsp; <a href="{{linkedin}}">LinkedIn</a> &nbsp; | &nbsp; <a href="{{github}}">GitHub</a></address>
+  <p class="target">{{availability}} in {{focus}}.</p>
+</header>
+<h2>Education</h2>
+{{education}}
+<h2>Experience</h2>
+<section>
+  <div class="row"><strong>{{intern-title}}</strong><span>{{intern-period}}</span></div>
+  <i>{{intern-company}}, {{intern-location}}</i>
+  <ul>
+    <li>Developed a large language model (LLM) agent for knowledge retrieval.</li>
+    <li>Trained machine learning models for digital signal processing (DSP) on NVIDIA GPUs using CUDA and optimized the models for inference.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><strong>Research Assistant | ZKP Acceleration Software / Hardware Co-Design</strong><span>Aug 2023 – Present</span></div>
+  <i>Secure and Trustworthy Hardware (SETH) Lab, Texas A&amp;M University, College Station, TX</i>
+  <ul>
+    <li>Profiled <a href="{{profiling-code}}">zero-knowledge proof libraries</a> on CPUs to identify memory bottlenecks and opportunities for parallel execution.</li>
+    <li>Co-designed <a href="{{modsram-url}}">ModSRAM</a> for large-number modular multiplication in memory. The design used 52% fewer cycles than prior designs.</li>
+    <li>Implemented and simulated designs for CPUs, FPGAs, and ASICs.</li>
+  </ul>
+</section>
+<section>
+  <div class="row"><strong>Research Assistant | NTT Hardware Accelerator for PQC/FHE</strong><span>Dec 2022 – Jun 2023</span></div>
+  <i>Institute of Computing Technology, Chinese Academy of Sciences, Beijing, China</i>
+  <ul>
+    <li>Designed a memory layout to eliminate pipeline stalls in number theoretic transform accelerators. Verified conflict-free access and estimated cycle counts with FPGA and ASIC simulations.</li>
+  </ul>
+</section>
+<h2>Selected research and projects</h2>
+<section>
+  <div class="row"><strong><a href="{{edatracer-url}}">EDATracer | LLM agents for electronic design automation</a></strong><span>2026 preprint</span></div>
+  <p>Co-authored a study of AI agents that retrieve evidence from chip design files, logs, and reports. On 90 questions, EDATracer’s first-try pass rate averaged 7.2 percentage points above Claude Code’s.</p>
+</section>
+<section>
+  <div class="row"><strong><a href="{{zkpu-url}}">ZKPU | Hardware acceleration for zero-knowledge proofs</a></strong><span>2026 preprint</span></div>
+  <p>Co-authored a study of a reconfigurable processor for two proof families. In simulation, ZKPU averaged a 9.5× speedup over UniZK across two Plonky2 benchmarks.</p>
+</section>
+<section>
+  <div class="row"><strong>Sparse CNN accelerator | Tianjin University</strong><span>Dec 2022 – Jun 2023</span></div>
+  <p>Implemented sparse encoding on a Xilinx FPGA with Vitis HLS. On VGG, the accelerator achieved up to 3.08× speedup and 2.3× energy efficiency compared with the dense implementation.</p>
+</section>
+<h2>Technical skills</h2>
+<p><strong>Languages</strong> &nbsp; {{languages}}</p>
+<p><strong>Hardware design</strong> &nbsp; {{hardware}}</p>
+<p><strong>Performance and systems</strong> &nbsp; {{systems}}</p>
+</body>
+</html>

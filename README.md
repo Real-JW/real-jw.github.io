@@ -1,13 +1,27 @@
-# Jiawen Wu's personal website
+# Jiawen Wu’s personal website
 
-GitHub Pages serves the generated HTML files at the repository root. Every page
-contains its navigation and content before JavaScript runs, including the homepage
-biography, education, and publications. The existing card layout, colors,
-responsive typography, dark mode, and logo interaction are retained.
+[real-jw.github.io](https://real-jw.github.io/) is a static site with five main
+pages and two research summaries. GitHub Pages serves the files at the repository
+root. Edit the sources under [src/](src/) and rebuild to update the site.
 
-## Edit and build
+## Find the right file
 
-Python 3.9+ is the only build dependency. Run from this repository:
+| What you want to change | Where to edit |
+| --- | --- |
+| Biography, education, experience, skills and contact links | [src/data/profile.json](src/data/profile.json) |
+| Publications and research summaries | [publications.json](src/data/publications.json) and [studies.json](src/data/studies.json) |
+| News and projects | [src/data/blog.json](src/data/blog.json) |
+| Page titles, descriptions and site URL | [src/data/site.json](src/data/site.json) |
+| Page layouts | [src/templates/base.html](src/templates/base.html) and [pages/](src/templates/pages/) |
+| Navigation, footer and shared sections | [src/templates/partials/](src/templates/partials/) |
+| CV and résumé | [src/templates/documents/](src/templates/documents/) and [cv.css](assets/css/cv.css) |
+| Site styling and interactions | [style.css](assets/css/style.css) and [assets/js/](assets/js/) |
+| Photos, logo and downloads | [assets/images/](assets/images/) and [assets/documents/](assets/documents/) |
+
+## Build and check
+
+Run these commands from the repository root with Python 3.9 or newer. The site
+build uses the standard library.
 
 ```sh
 python3 scripts/build_site.py
@@ -15,67 +29,21 @@ python3 scripts/build_site.py --check
 python3 scripts/check_site.py
 ```
 
-Commit the generated root HTML files, `sitemap.xml`, and `robots.txt` together with
-source changes before deploying. The GitHub Actions check rejects stale output
-and validates the public pages. Existing GitHub Pages hosting can continue to
-publish the repository root; no hosting migration or JavaScript runtime is needed.
+To preview the site locally, run `python3 -m http.server 8000 --bind 127.0.0.1`
+and open [localhost:8000](http://localhost:8000/).
 
-| Source | Purpose |
-| --- | --- |
-| `data/profile.json` | Biography, research interests, education, public profiles, and last-updated date |
-| `data/publications.json` | Publication titles, authors, venues, and links |
-| `data/blog.json` | Research news and projects |
-| `data/site.json` | Site URL, unique page titles/descriptions, Google verification filename or optional HTML-tag token |
-| `_templates/*.html` | Page layouts; edit these instead of the generated root HTML files |
-| `includes/*.html` | Shared component templates and SEO metadata |
-| `assets/css/` | Existing visual styling |
-| `assets/js/` | Dark-mode and logo interactions; content does not depend on these |
+Rebuild after editing content, templates, CSS or JavaScript. Commit the updated
+root HTML, BibTeX, [profile.json](profile.json), [llms.txt](llms.txt),
+[sitemap.xml](sitemap.xml) and [robots.txt](robots.txt) alongside their sources.
+The [CI workflow](.github/workflows/check-site.yml) checks for stale files,
+validates pages and links, and checks JavaScript syntax.
 
-The page follows the visitor's OS light/dark setting by default. The nav toggle
-switches to the opposite scheme and stores that choice; toggling back to the OS
-scheme clears it. Colors are tokens in `assets/css/style.css` that use
-`light-dark()`.
+## Maintenance
 
-The profile photo and banner are served as resized WebP files, with PNG/JPEG
-fallbacks. After replacing `assets/images/ProfilePic.png` or `Banna.jpg`, run
-`python3 scripts/optimize_images.py` (requires Pillow) and commit the generated
-`profile-*` and `banner-*` files.
+- [Update the CV, résumé, images and content](docs/maintenance.md)
+- [Manage Google verification and indexing](docs/search-console.md)
+- [Browse the build commands](scripts/) and [shared Python modules](scripts/sitegen/)
+- [Read the changelog](docs/CHANGELOG.md)
 
-Set `profile.json`'s `lastUpdated` when editing the profile. News dates render in
-English without browser timezone shifts. Items with no destination URL render as
-text instead of links that reload the current page. The build escapes content and
-checks link protocols before inserting it into HTML.
-
-The Jekyll configuration excludes build sources from the published site. The
-sitemap lists only the five public pages, using `/` as the homepage canonical.
-The generated crawler rules permit all crawlers, including AI search and training
-crawlers, and allow CSS, JavaScript, images, and public PDFs. Crawler permission is
-not a guarantee of indexing, rankings, or inclusion in AI answers.
-
-## Google Search Console
-
-Ownership and indexing must be verified against the deployed site using your
-Google account; local checks cannot confirm Google's index.
-
-1. Open [Google Search Console](https://search.google.com/search-console) and add
-   the URL-prefix property `https://real-jw.github.io/`.
-2. Choose **HTML file** verification. The supplied file is already stored in
-   `data/googlec205ab2e97d1722b.html`, and `googleSiteVerificationFile` in
-   `data/site.json` tells the build to copy it unchanged to the site root.
-   HTML-tag verification is also supported through `googleSiteVerification`.
-3. Rebuild and deploy the site through your normal GitHub Pages process. Check
-   `https://real-jw.github.io/googlec205ab2e97d1722b.html`, then return to Search
-   Console and click **Verify**. Keep this file deployed after verification.
-4. Submit `sitemap.xml` in **Sitemaps**.
-5. Use **URL Inspection** on the homepage and the other four pages. Run **Test
-   live URL**, review the retrieved HTML, and request indexing where appropriate.
-6. Monitor indexing and search impressions for your name, ZKP hardware, hardware
-   security, and LLM agents for EDA.
-
-Validate the deployed profile markup with Google's
-[Rich Results Test](https://search.google.com/test/rich-results).
-
-Google's instructions:
-[ownership verification](https://support.google.com/webmasters/answer/9008080),
-[URL inspection](https://support.google.com/webmasters/answer/9012289), and
-[sitemap submission](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).
+The [Jekyll configuration](_config.yml) excludes `src/`, `scripts/`, `docs/`
+and this README from the published site.

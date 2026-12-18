@@ -1,12 +1,18 @@
 # Logs
 *.log
 
-# Dependencies
+# Dependencies and caches
 node_modules/
+__pycache__/
+*.pyc
+.venv/
+.jekyll-cache/
+.sass-cache/
 
 # Build outputs
 dist/
 build/
+_site/
 
 # Environment files
 .env
