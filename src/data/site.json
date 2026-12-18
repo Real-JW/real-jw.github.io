@@ -4,6 +4,7 @@
   "googleSiteVerificationFile": "googlec205ab2e97d1722b.html",
   "pages": {
     "index.html": {
+      "featuredWork": ["chipzk", "zkp-performance", "edatracer", "zkpu", "modsram"],
       "title": "Jiawen Wu | LLM Agents & Zero-Knowledge Proof Hardware",
       "description": "Jiawen Wu is a Computer Engineering Ph.D. student at Texas A&M researching LLM agents for chip design and hardware acceleration for zero-knowledge proofs (ZKPs)."
     },

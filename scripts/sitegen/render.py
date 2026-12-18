@@ -177,9 +177,10 @@ def render_page(page, info, metadata, values, profile, publications, studies, bl
         context['about-heading'] = '<h2><a class="section-link" href="aboutMe.html">About Me</a></h2>'
         context['greeting'] = '<p>Hi there! Welcome to Jiawen’s homepage.</p>'
         context['service'] = ''
+        by_id = {pub['id']: pub for pub in publications}
         context['featured-work'] = '\n'.join(
-            publication(pub, owner, studies, True, include_id=False)
-            for slug in ('edatracer', 'zkpu', 'modsram') for pub in publications if pub['id'] == slug)
+            publication(by_id[slug], owner, studies, detailed=True, include_id=False)
+            for slug in info['featuredWork'])
     if page == 'aboutMe.html':
         context['about-heading'] = '<h1>About Me</h1>'
         context['greeting'] = ''

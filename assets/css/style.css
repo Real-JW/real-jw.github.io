@@ -19,6 +19,7 @@
   --tap: max(44px, 2.75rem);
   --radius: clamp(20px, 4vw, 32px);
   --speed: 130ms;
+  --switch: 200ms;
 }
 
 @supports not (color: light-dark(white, black)) {
@@ -168,10 +169,29 @@ nav {
   border: 1px solid var(--line);
   border-radius: 32px;
   background: var(--panel);
-  box-shadow: 0 4px 16px rgb(0 0 0 / 9%);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 10%);
   font-size: clamp(0.8125rem, 0.6rem + 0.9vw, 1rem);
   font-weight: 600;
   line-height: 1.2;
+}
+
+/* Restrict the blur to the floating bar. Keep a solid panel as the fallback. */
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  nav {
+    background: color-mix(in srgb, var(--panel) 65%, transparent);
+    border-color: light-dark(rgb(0 0 0 / 10%), rgb(255 255 255 / 18%));
+    box-shadow: 0 4px 18px rgb(0 0 0 / 12%), inset 0 1px rgb(255 255 255 / 20%);
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+    backdrop-filter: blur(18px) saturate(150%);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+  nav {
+    background: var(--panel);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 nav a, nav button, .resources a, .back-link, #copy-email {
@@ -185,24 +205,43 @@ nav a, nav button, .resources a, .back-link, #copy-email {
 }
 
 nav a, nav button {
+  position: relative;
+  isolation: isolate;
   color: var(--ink);
   padding-inline: clamp(4px, 5vw - 13px, 16px);
   white-space: nowrap;
 }
 
 nav a { display: block; align-content: center; }
-nav [aria-current], .back-link {
-  background: var(--active);
-  color: var(--on-active);
+/* Animate the pill independently so the label and hit area stay in place. */
+nav :is(a, button)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  transition: background-color var(--speed), scale var(--switch) ease-out;
 }
+
+nav [aria-current], .back-link { color: var(--on-active); }
+nav [aria-current]::before, .back-link { background: var(--active); }
+nav :is(a:not([aria-current]), button):active::before { background: var(--wash); }
 
 #theme-toggle {
   width: var(--tap);
   padding: 0;
 }
 
+#theme-toggle :is(.moon, .sun) {
+  transform-origin: center;
+  transition: transform 280ms ease-out, opacity var(--speed);
+}
+
 #theme-toggle[data-dark="true"] .moon,
-#theme-toggle[data-dark="false"] .sun { display: none; }
+#theme-toggle[data-dark="false"] .sun {
+  opacity: 0;
+  transform: rotate(-80deg) scale(0.5);
+}
 
 @media (max-width: 32em) {
   nav a span { display: none; }
@@ -440,11 +479,9 @@ footer a { font-size: 0.9375rem; font-weight: 600; padding-block: 12px; }
 
 /* Input feedback */
 @media (hover: hover) {
-  :is(a, button):hover {
-    transition-property: background-color, color, box-shadow, opacity;
-    text-decoration-thickness: 0.1em;
-  }
-  nav :is(a:not([aria-current]), button):hover, .resources a:hover, #copy-email:hover {
+  a:hover { text-decoration-thickness: 0.1em; }
+  nav :is(a:not([aria-current]), button):hover { color: var(--accent); }
+  nav :is(a:not([aria-current]), button):hover::before, .resources a:hover, #copy-email:hover {
     background: var(--wash);
     color: var(--accent);
   }
@@ -463,10 +500,44 @@ footer a { font-size: 0.9375rem; font-weight: 600; padding-block: 12px; }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
+  html, nav, section, .logo-block, .meta, .highlight, .metric-track, .metric-bar, footer {
+    transition: background-color var(--switch), color var(--switch), border-color var(--switch);
+  }
+  a, button, .card {
+    transition: background-color var(--speed), color var(--speed), border-color var(--speed),
+                box-shadow var(--speed), opacity var(--speed);
+  }
+  nav :is(a, button):active::before {
+    scale: 0.9;
+    transition-duration: 65ms;
+  }
+  nav [aria-current]::before { animation: select-tab 260ms ease-out; }
+  #theme-toggle svg { transition: scale var(--speed); }
+  #theme-toggle:active svg { scale: 0.8; }
+
+  /* Bring in the new page without layering two sets of text. */
+  @view-transition { navigation: auto; }
+  nav { view-transition-name: site-nav; }
+  ::view-transition-group(*) { animation-duration: var(--switch); }
+  ::view-transition-old(*) { display: none; }
+  ::view-transition-new(site-nav) { animation: none; }
+  ::view-transition-new(root) { animation: page-enter var(--switch) ease-out; }
+  ::view-transition { pointer-events: none; }
+}
+
+@keyframes page-enter {
+  from { opacity: 0.8; transform: translateY(6px); }
+}
+
+@keyframes select-tab {
+  0% { transform: scale(0.84); }
+  65% { transform: scale(1.035); }
+  100% { transform: scale(1); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :root { --speed: 0s; }
+  :root { --speed: 0s; --switch: 0s; }
+  #theme-toggle :is(.moon, .sun) { transition: none; }
 }
 
 @media (forced-colors: active) {

@@ -14,6 +14,8 @@ updating a venue or promoting a preprint to a conference paper. These IDs drive
 links such as `research.html#zkpu`. The Research page includes JSON-LD for each
 work. Entries in [studies.json](../src/data/studies.json) use the same IDs to
 generate the ZKPU and EDATracer pages and their matching BibTeX citations.
+To reorder Featured Work, edit the `featuredWork` list under `index.html` in
+[site.json](../src/data/site.json). The full publication list keeps its own order.
 
 [News and projects](../src/data/blog.json) accept dates in `YYYY-MM` or
 `YYYY-MM-DD` format. The build formats dates in English, escapes content and
